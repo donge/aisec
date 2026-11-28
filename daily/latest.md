@@ -1,68 +1,68 @@
-# 🤖🔒 AI+安全日报 | 2026-11-28
+# 🤖🔒 AI+安全日报 | 2026-11-29
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. Flaw in Linux NFS file sharing exposes servers to remote takeover
+### ⚠️ 1. CVE-2026-133971 [CRITICAL 9.8]
 
-Researchers have found a critical flaw in the Linux kernel’s NFS file-sharing server that lets unauthenticated attackers obtain a root shell on affected systems. The flaw remained undetected in the kernel for 12 years, until two researchers, one using an AI agent, discovered it independently. NFS is
+An authentication bypass vulnerability exists in the web management interface of HPE Networking Management Software (Airwave). Successful exploitation could allow an unauthenticated remote attacker to gain unauthorized administrative access to the affected system, impacting the confidentiality and i
 
-> **来源**: [Flaw in Linux NFS file sharing exposes servers to remote takeover](https://www.csoonline.com/article/4254114/flaw-in-linux-nfs-file-sharing-exposes-servers-to-remote-takeover.html)  #CSO Online
+> **来源**: [CVE-2026-133971 [CRITICAL 9.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-133971)  CVSS 9.8 CRITICAL · #NVD · #漏洞
 
-### 📰 2. NGINX2Root (CVE-2026-123007): Frequently asked questions about five critical NGINX vulnerabilities
+### ⚠️ 2. CVE-2026-69695 [HIGH 8.8]
 
-Frequently asked questions about five critical NGINX remote code execution vulnerabilities and five additional flaws fixed in F5’s November 18 out-of-band release.Change logUpdate November 19: Added the Censys exposure data, test and lab reproductions and refined proof-of-concept details and added T
+Handesk through 1.5 contains an unrestricted file upload vulnerability in Attachment::storeAttachmentFromRequest() that allows authenticated agents to upload files with arbitrary extensions by attaching them to ticket comments without extension, MIME type, or size validation. Attackers can upload a 
 
-> **来源**: [NGINX2Root (CVE-2026-123007): Frequently asked questions about five critical NGINX vulnerabilities](https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx)  #Tenable Blog
+> **来源**: [CVE-2026-69695 [HIGH 8.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-69695)  CVSS 8.8 HIGH · #NVD · #漏洞
 
-### 📰 3. Fix Tenable One findings where developers work: Tenable and OpenAI Daybreak Defense Factory
+### 📰 3. 1Password data breach included some customer info, internal source code
 
-Tenable One customers can now bring selected findings into OpenAI Daybreak Defense Factory through a local Codex Security CLI import with Tenable’s description and solution attached, so developers can fix them where they already work. OpenAI built the connector, one of the select supported integrati
+1Password is reassuring customers that their password vaults are safe after the theft of both account records for a subset of its users and source code from its private repositories. The company said it began investigating the incident on November 19, after it detected indications that an employee’s
 
-> **来源**: [Fix Tenable One findings where developers work: Tenable and OpenAI Daybreak Defense Factory](https://www.tenable.com/blog/openai-connector-tenable-one-codex-security)  #Tenable Blog
+> **来源**: [1Password data breach included some customer info, internal source code](https://www.csoonline.com/article/4254142/1password-data-breach-included-some-customer-info-internal-source-code.html)  #CSO Online
 
-### 📰 4. UK Welfare and Pension Services Taken Offline Following Cyber Incident
+### ⚠️ 4. CVE-2026-133972 [CRITICAL 9.8]
 
-The DWP said that online services had been taken offline as a precaution following a cyber-incident, regular pension and benefit payments have not been affected
+A vulnerability in system functionality could allow an attacker with network access to bypass authentication. Successful exploitation could potentially allow an attacker to perform unauthorized actions, affecting system integrity and confidentiality.
 
-> **来源**: [UK Welfare and Pension Services Taken Offline Following Cyber Incident](https://www.infosecurity-magazine.com/news/uk-welfare-services-offline/)  #Infosecurity Magazine
+> **来源**: [CVE-2026-133972 [CRITICAL 9.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-133972)  CVSS 9.8 CRITICAL · #NVD · #漏洞
 
-### 📰 5. CyberStrikeAI Creator Shuts Down Open-Source AI Offensive Framework
+### ⚠️ 5. CVE-2026-66052 [HIGH 8.8]
 
-The open source version of CyberStrikeAI has been permanently removed from, but an enterprise version of the AI pentesting tool is still accessible
+Comviva Revenue Plus (MobiLytix Customer Value Management) 3.0.0 contains an expression language injection vulnerability in the user administration module, where the POST /rp/manageUser endpoint handled by manageUsersAction evaluates the name of an arbitrary request parameter as a server-side Java E
 
-> **来源**: [CyberStrikeAI Creator Shuts Down Open-Source AI Offensive Framework](https://www.infosecurity-magazine.com/news/cyberstrikeai-shut-down-threatbook/)  #Infosecurity Magazine
+> **来源**: [CVE-2026-66052 [HIGH 8.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-66052)  CVSS 8.8 HIGH · #NVD · #漏洞
 
-### 📰 6. Virginia, Oregon hit SpaceX with fresh lawsuits over Grok-created CSAM
+### 📰 6. Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938)
 
-The lawsuit alleges that weak safeguards around nudification were a primary selling point for Musk’s business strategy to differentiate Grok and other competing AI models. The post Virginia, Oregon hit SpaceX with fresh lawsuits over Grok-created CSAM appeared first on CyberScoop.
+Oracle addresses 640 CVEs in its November 2026 Critical Security Patch Update with 655 patches, including 62 critical updates.Key TakeawaysThe November 2026 Critical Security Patch Update (CSPU) contains fixes for 640 unique CVEs in 655 security updates62 issues (9.5% of all patches) were assigned a
 
-> **来源**: [Virginia, Oregon hit SpaceX with fresh lawsuits over Grok-created CSAM](https://cyberscoop.com/virginia-oregon-sue-spacex-grok-deepfakes/)  #CyberScoop
+> **来源**: [Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938)](https://www.tenable.com/blog/oracle-november-2026-critical-security-patch-update-addresses-640-cves-cve-2026-114938)  #Tenable Blog
 
-### 📰 7. Indicted Kosovo credit card theft suspect extradited to US
+### 📰 7. CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers
 
-Authorities say a hard drive in the possession of Hektor Avdyli contained millions of payment card numbers. The post Indicted Kosovo credit card theft suspect extradited to US appeared first on CyberScoop.
+Food retailers are in the firing line again after manufacturer Danfoss issued an alert about a critical new flaw
 
-> **来源**: [Indicted Kosovo credit card theft suspect extradited to US](https://cyberscoop.com/hektor-avdyli-kosovo-credit-card-fraud-extradition/)  #CyberScoop
+> **来源**: [CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers](https://www.infosecurity-magazine.com/news/cisa-alert-danfoss-critical-flaw/)  #Infosecurity Magazine
 
-### 📰 8. Kirsten Davies to become national cyber director nominee, Jay Clayton takes acting director job
+### 📰 8. Meta Muse booked an Airbnb without permission – and that’s not the worst of it
 
-After a brief stint as acting director, Davies will become the pick to succeed Sean Cairncross and National Cyber Director Clayton will do double duty. The post Kirsten Davies to become national cyber director nominee, Jay Clayton takes acting director job appeared first on CyberScoop.
+Meta employees have reported alarming privacy violations involving Muse, including unauthorized actions. An investigation also found the AI agent accessed private messages.
 
-> **来源**: [Kirsten Davies to become national cyber director nominee, Jay Clayton takes acting director job](https://cyberscoop.com/kirsten-davies-jay-clayton-national-cyber-director/)  #CyberScoop
+> **来源**: [Meta Muse booked an Airbnb without permission – and that’s not the worst of it](https://www.zdnet.com/tech/meta-muse-privacy-violatons-employees-report/)  #ZDNet Security
 
-### 📰 9. Java4Shell Vulnerability Allows Remote Attacks on Major Java Apps
+### 📰 9. Microsoft Warns of Coordinated Phishing Campaign Leveraging M365 Service Outage
 
-A critical OpenJDK vulnerability could expose major Java applications to remote code execution, prompting CISA to urge organizations implement mitigations
+Microsoft said the high volume campaign was likely designed to capture user credentials, and urged organizations to investigate signs of compromise
 
-> **来源**: [Java4Shell Vulnerability Allows Remote Attacks on Major Java Apps](https://www.infosecurity-magazine.com/news/java4shell-vulnerability-remote/)  #Infosecurity Magazine
+> **来源**: [Microsoft Warns of Coordinated Phishing Campaign Leveraging M365 Service Outage](https://www.infosecurity-magazine.com/news/microsoft-phishing-service-outage/)  #Infosecurity Magazine
 
-### 📰 10. Optimizely Flaw Exploited to Serve Malicious Code to Visitors of 178 Organizations
+### 📰 10. Fully Autonomous Agentic Attacks Are Three Months Away, Google Warns
 
-An attacker abused an Optimizely flaw to plant malicious code on websites of 178 organizations
+Google Threat Intelligence Group warns of “paradigm shift” in use of agentic pen-test frameworks
 
-> **来源**: [Optimizely Flaw Exploited to Serve Malicious Code to Visitors of 178 Organizations](https://www.infosecurity-magazine.com/news/optimizely-hack-malware-178-orgs/)  #Infosecurity Magazine
+> **来源**: [Fully Autonomous Agentic Attacks Are Three Months Away, Google Warns](https://www.infosecurity-magazine.com/news/fully-autonomous-agentic-attacks/)  #Infosecurity Magazine
 
 ---
 
