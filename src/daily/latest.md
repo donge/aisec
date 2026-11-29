@@ -1,69 +1,69 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2026-11-29
+# 🤖🔒 AI+安全日报 | 2026-11-30
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### ⚠️ 1. CVE-2026-133971 [CRITICAL 9.8]
+### ⚠️ 1. CVE-2026-137660 [HIGH 7.3]
 
-An authentication bypass vulnerability exists in the web management interface of HPE Networking Management Software (Airwave). Successful exploitation could allow an unauthenticated remote attacker to gain unauthorized administrative access to the affected system, impacting the confidentiality and i
+A vulnerability has been found in stylefeng Guns up to 2.2. Affected by this issue is the function TokenAndPermissionInterceptor.preHandle of the file TokenAndPermissionInterceptor.java of the component JWT Signing. Such manipulation leads to use of hard-coded cryptographic key . It is possible to 
 
-> **来源**: [CVE-2026-133971 [CRITICAL 9.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-133971)  CVSS 9.8 CRITICAL · #NVD · #漏洞
+> **来源**: [CVE-2026-137660 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-137660)  CVSS 7.3 HIGH · #NVD · #漏洞
 
-### ⚠️ 2. CVE-2026-69695 [HIGH 8.8]
+### 📰 2. Cryptographers form review group in the midst of rumors over encryption discoveries
 
-Handesk through 1.5 contains an unrestricted file upload vulnerability in Attachment::storeAttachmentFromRequest() that allows authenticated agents to upload files with arbitrary extensions by attaching them to ticket comments without extension, MIME type, or size validation. Attackers can upload a 
+Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break. The post Cryptographers form review group in the midst of rumors over encryption discoveries appeared first on CyberScoop.
 
-> **来源**: [CVE-2026-69695 [HIGH 8.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-69695)  CVSS 8.8 HIGH · #NVD · #漏洞
+> **来源**: [Cryptographers form review group in the midst of rumors over encryption discoveries](https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/)  #CyberScoop
 
-### 📰 3. 1Password data breach included some customer info, internal source code
+### 📰 3. Google Cloud Requires AI Agents to Access Workspace Through Approved Methods
 
-1Password is reassuring customers that their password vaults are safe after the theft of both account records for a subset of its users and source code from its private repositories. The company said it began investigating the incident on November 19, after it detected indications that an employee’s
+Google Cloud users will soon be required to use Workspace MCP servers or command line interface to connect AI agents to tools like Gmail, Google Drive or Docs
 
-> **来源**: [1Password data breach included some customer info, internal source code](https://www.csoonline.com/article/4254142/1password-data-breach-included-some-customer-info-internal-source-code.html)  #CSO Online
+> **来源**: [Google Cloud Requires AI Agents to Access Workspace Through Approved Methods](https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/)  #Infosecurity Magazine
 
-### ⚠️ 4. CVE-2026-133972 [CRITICAL 9.8]
+### 📰 4. Home Office Reprimanded After GDPR Failure at the Border
 
-A vulnerability in system functionality could allow an attacker with network access to bypass authentication. Successful exploitation could potentially allow an attacker to perform unauthorized actions, affecting system integrity and confidentiality.
+The ICO has reprimanded the Home Office after data integrity failings caused distress at the border
 
-> **来源**: [CVE-2026-133972 [CRITICAL 9.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-133972)  CVSS 9.8 CRITICAL · #NVD · #漏洞
+> **来源**: [Home Office Reprimanded After GDPR Failure at the Border](https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/)  #Infosecurity Magazine
 
-### ⚠️ 5. CVE-2026-66052 [HIGH 8.8]
+### 📰 5. New Inception Extortion Brand Tied to SSO Vishing Campaign
 
-Comviva Revenue Plus (MobiLytix Customer Value Management) 3.0.0 contains an expression language injection vulnerability in the user administration module, where the POST /rp/manageUser endpoint handled by manageUsersAction evaluates the name of an arbitrary request parameter as a server-side Java E
+Okta and ReversingLabs linked Inception to an SSO vishing campaign targeting employee credentials
 
-> **来源**: [CVE-2026-66052 [HIGH 8.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-66052)  CVSS 8.8 HIGH · #NVD · #漏洞
+> **来源**: [New Inception Extortion Brand Tied to SSO Vishing Campaign](https://www.infosecurity-magazine.com/news/inception-extortion-sso-vishing/)  #Infosecurity Magazine
 
-### 📰 6. Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938)
+### 📰 6. Address AI Agent Risks or Face Action, FCA Warns Financial Firms
 
-Oracle addresses 640 CVEs in its November 2026 Critical Security Patch Update with 655 patches, including 62 critical updates.Key TakeawaysThe November 2026 Critical Security Patch Update (CSPU) contains fixes for 640 unique CVEs in 655 security updates62 issues (9.5% of all patches) were assigned a
+The FCA said financial organizations must provide effective oversight and governance controls for AI agents, amid rising deployment in the sector
 
-> **来源**: [Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938)](https://www.tenable.com/blog/oracle-november-2026-critical-security-patch-update-addresses-640-cves-cve-2026-114938)  #Tenable Blog
+> **来源**: [Address AI Agent Risks or Face Action, FCA Warns Financial Firms](https://www.infosecurity-magazine.com/news/ai-agent-risks-face-action-fca/)  #Infosecurity Magazine
 
-### 📰 7. CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers
+### 📰 7. Patel mum on FBI crime info database hack, citing ongoing investigation
 
-Food retailers are in the firing line again after manufacturer Danfoss issued an alert about a critical new flaw
+The breach of the National Crime Information Center was the second in recent months for the bureau. The post Patel mum on FBI crime info database hack, citing ongoing investigation appeared first on CyberScoop.
 
-> **来源**: [CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers](https://www.infosecurity-magazine.com/news/cisa-alert-danfoss-critical-flaw/)  #Infosecurity Magazine
+> **来源**: [Patel mum on FBI crime info database hack, citing ongoing investigation](https://cyberscoop.com/kash-patel-fbi-ncic-database-hack/)  #CyberScoop
 
-### 📰 8. Meta Muse booked an Airbnb without permission – and that’s not the worst of it
+### 📰 8. Tomorrow’s quantum threat is today’s open door
 
-Meta employees have reported alarming privacy violations involving Muse, including unauthorized actions. An investigation also found the AI agent accessed private messages.
+Post-quantum cryptography deserves a place on the roadmap. But in operational technology, the threats doing damage today are far more basic, and far more urgent. The post Tomorrow’s quantum threat is today’s open door appeared first on CyberScoop.
 
-> **来源**: [Meta Muse booked an Airbnb without permission – and that’s not the worst of it](https://www.zdnet.com/tech/meta-muse-privacy-violatons-employees-report/)  #ZDNet Security
+> **来源**: [Tomorrow’s quantum threat is today’s open door](https://cyberscoop.com/ot-security-post-quantum-cryptography-op-ed/)  #CyberScoop
 
-### 📰 9. Microsoft Warns of Coordinated Phishing Campaign Leveraging M365 Service Outage
+### 📰 9. Turning Up the Heat: Inside the Attacks on Europe’s Refrigeration Systems
 
-Microsoft said the high volume campaign was likely designed to capture user credentials, and urged organizations to investigate signs of compromise
+Unit 42 examines recent cyberattacks targeting European refrigeration systems and outlines defense and mitigation strategies. The post Turning Up the Heat: Inside the Attacks on Europe’s Refrigeration Systems appeared first on Unit 42.
 
-> **来源**: [Microsoft Warns of Coordinated Phishing Campaign Leveraging M365 Service Outage](https://www.infosecurity-magazine.com/news/microsoft-phishing-service-outage/)  #Infosecurity Magazine
+> **来源**: [Turning Up the Heat: Inside the Attacks on Europe’s Refrigeration Systems](https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/)  #Unit 42
 
-### 📰 10. Fully Autonomous Agentic Attacks Are Three Months Away, Google Warns
+### 📰 10. Microsoft Patches More Than 1,400 Security Flaws
 
-Google Threat Intelligence Group warns of “paradigm shift” in use of agentic pen-test frameworks
+Microsoft today issued updates to fix more than 1,400 security vulnerabilities in its Windows operating systems and other software. Today's epic patch batch dwarfs September's record of nearly 1,000 fixes, which was already about ten times the normal monthly patch load from Redmond.
 
-> **来源**: [Fully Autonomous Agentic Attacks Are Three Months Away, Google Warns](https://www.infosecurity-magazine.com/news/fully-autonomous-agentic-attacks/)  #Infosecurity Magazine
+> **来源**: [Microsoft Patches More Than 1,400 Security Flaws](https://krebsonsecurity.com/2026/10/microsoft-patches-more-than-1400-security-flaws/)  #Krebs on Security
 
 ---
 
