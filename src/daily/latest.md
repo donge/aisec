@@ -1,69 +1,69 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2026-12-01
+# 🤖🔒 AI+安全日报 | 2026-12-02
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. As ARTEX fuels machine-speed attacks, Microsoft unveils AI agents for defense
+### ⚠️ 1. CVE-2026-138374 [HIGH 7.5] 🔬
 
-Microsoft has issued fresh details on ARTEX, the open-source AI tool suspected of being used in the recent breach of an unclassified CIA system, while showing how its newly launched multi-agent offering, Microsoft Perception, can help identify exposure and prioritize remediation. Perception, which i
+AsyncSSH 2.7.0 before 2.24.2 contains an argument injection vulnerability that allows attackers supplying host or user names to add arguments to the local proxy program by embedding whitespace or quote characters substituted into %h, %n or %r ProxyCommand tokens before splitting. Attackers can injec
 
-> **来源**: [As ARTEX fuels machine-speed attacks, Microsoft unveils AI agents for defense](https://www.csoonline.com/article/4254459/as-artex-fuels-machine-speed-attacks-microsoft-unveils-ai-agents-for-defense.html)  #CSO Online
+> **来源**: [CVE-2026-138374 [HIGH 7.5] 🔬](https://nvd.nist.gov/vuln/detail/CVE-2026-138374)  CVSS 7.5 HIGH · #NVD · #漏洞
 
-### ⚠️ 2. CVE-2026-138050 [HIGH 7.3]
+### 📰 2. React2Keys makes forgotten React2Shell exposure an expensive mistake
 
-A weakness has been identified in OpenAirInterface oai-cn5g-udr up to 2.2.2. This vulnerability affects unknown code of the file src/udr_app/database/mysql_db.cpp of the component Nudr_DR. Executing a manipulation of the argument ueId can lead to sql injection. The attack may be launched remotely. T
+Nearly a year after the disclosure of the critical React2Shell vulnerability, attackers are still abusing exposed Next.js servers in large-scale credential harvesting operations. A campaign dubbed React2Keys has stolen more than 50,000 credentials spanning AI services, cloud infrastructure, database
 
-> **来源**: [CVE-2026-138050 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-138050)  CVSS 7.3 HIGH · #NVD · #漏洞
+> **来源**: [React2Keys makes forgotten React2Shell exposure an expensive mistake](https://www.csoonline.com/article/4255116/react2keys-makes-forgotten-react2shell-exposure-an-expensive-mistake.html)  #CSO Online
 
-### 📰 3. Trojanized AI coding skills steal credentials and propagate malware
+### 📰 3. Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes
 
-A security firm is reporting a massive malicious AI coding skills campaign that delivers a Windows trojan to steal sensitive data and credentials and distribute copies of the malware to its victims. Dubbed TrojanPony by the AIR Research team who discovered it, the campaign, ongoing since July, publi
+Docker has patched a high-severity vulnerability in Docker Sandboxes that could allow malicious third-party AI agent kits to steal developers’ API credentials through seemingly routine software updates. Tracked as CVE-2026-136998, the vulnerability exploits a flaw in how Docker Sandboxes remembers a
 
-> **来源**: [Trojanized AI coding skills steal credentials and propagate malware](https://www.csoonline.com/article/4254936/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware.html)  #CSO Online
+> **来源**: [Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes](https://www.csoonline.com/article/4255670/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes.html)  #CSO Online
 
-### 📰 4. College Board limits services as it investigates security incident
+### ⚠️ 4. CVE-2026-138223 [CRITICAL 10]
 
-The College Board is investigating a suspected cyberattack that may have involved ARTEX, while new account creation and its financial aid application remain temporarily unavailable. The post College Board limits services as it investigates security incident appeared first on CyberScoop.
+A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a templa
 
-> **来源**: [College Board limits services as it investigates security incident](https://cyberscoop.com/college-board-data-breach-ai-tool-artex/)  #CyberScoop
+> **来源**: [CVE-2026-138223 [CRITICAL 10]](https://nvd.nist.gov/vuln/detail/CVE-2026-138223)  CVSS 10 CRITICAL · #NVD · #漏洞
 
-### 📰 5. AI agents are finding deception technology hard to resist
+### 📰 5. UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities
 
-Deception technology is undergoing a radical transformation in the AI era, giving defenders new tools and techniques to detect and ensnare internal and external AI threat agents. Prior to the AI era, deception technology, or the practice of tricking cyber adversaries into digital traps using fabrica
+AI Security Institute test results for GPT-6 Astra should be a wake-up call for security teams, says NCSC
 
-> **来源**: [AI agents are finding deception technology hard to resist](https://www.csoonline.com/article/4250541/ai-agents-are-finding-deception-technology-hard-to-resist.html)  #CSO Online
+> **来源**: [UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities](https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/)  #Infosecurity Magazine
 
-### ⚠️ 6. CVE-2026-138005 [CRITICAL 10]
+### ⚠️ 6. CVE-2026-138274 [CRITICAL 10]
 
-A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the function gena.php::GENA_notify_init of the file htdocs/upnpinc/gena.php of the component UPnP Event Handler. Performing a manipulation of the argument uri results in os command injection. It is possible
+A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function loginCheck of the file /bin/httpd of the component Web Management Interface. This manipulation causes improper authentication. It is possible to initiate the attack remotely. The exploit has been made available
 
-> **来源**: [CVE-2026-138005 [CRITICAL 10]](https://nvd.nist.gov/vuln/detail/CVE-2026-138005)  CVSS 10 CRITICAL · #NVD · #漏洞
+> **来源**: [CVE-2026-138274 [CRITICAL 10]](https://nvd.nist.gov/vuln/detail/CVE-2026-138274)  CVSS 10 CRITICAL · #NVD · #漏洞
 
-### 📰 7. Anthropic’s quantum research is a reason to pay attention, not a reason to worry
+### 📰 7. FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis
 
-The AI company’s quantum research weakens the math behind two encryption standards only slightly, and the company says there is no real-world risk to today's security. The post Anthropic’s quantum research is a reason to pay attention, not a reason to worry appeared first on CyberScoop.
+FCA boss Nikhil Rathi has compared the threat of AI-powered cyber-attacks to that facing the UK in 1939
 
-> **来源**: [Anthropic’s quantum research is a reason to pay attention, not a reason to worry](https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/)  #CyberScoop
+> **来源**: [FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis](https://www.infosecurity-magazine.com/news/fca-dont-wait-crisis-before/)  #Infosecurity Magazine
 
-### 📰 8. The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting
+### 📰 8. Anthropic's lattice cryptography papers: Frequently asked questions about what they mean for post-quantum security
 
-We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42.
+Anthropic has published four theoretical papers on lattice cryptography, the math behind the new post-quantum standards ML-KEM and ML-DSA. The headline result is real, but it has no practical effect on today's security. Here's what was found, what it doesn't mean, and what to keep doing.Key takeaway
 
-> **来源**: [The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting](https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/)  #Unit 42
+> **来源**: [Anthropic's lattice cryptography papers: Frequently asked questions about what they mean for post-quantum security](https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security)  #Tenable Blog
 
-### 📰 9. Anthropic announces six-week delay for latest frontier model to address security
+### 📰 9. Black October and This Moment in Cybersecurity
 
-The delay gives researchers time to develop new protections, with CEO Dario Amodei said he could delay it further “if we are not satisfied with our safety and security progress by January.” The post Anthropic announces six-week delay for latest frontier model to address security appeared first on Cy
+Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Black October and This Moment in Cybersecurity appeared first on Unit 42.
 
-> **来源**: [Anthropic announces six-week delay for latest frontier model to address security](https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/)  #CyberScoop
+> **来源**: [Black October and This Moment in Cybersecurity](https://unit42.paloaltonetworks.com/black-october/)  #Unit 42
 
-### 📰 10. Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks
+### 📰 10. FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools
 
-A Rhysida affiliate leverages open-source AI coding agent OpenCode when conducting cyber-attacks
+For 90 days, the FBI will provide security actions organizations can take to defend against the moist advanced AI-driven cyber-attacks
 
-> **来源**: [Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks](https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/)  #Infosecurity Magazine
+> **来源**: [FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools](https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/)  #Infosecurity Magazine
 
 ---
 
