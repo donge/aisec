@@ -1,68 +1,68 @@
-# 🤖🔒 AI+安全日报 | 2026-12-04
+# 🤖🔒 AI+安全日报 | 2026-12-05
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. A costly disconnect between marketed vulnerability disclosures and practical reality
+### 📰 1. JetBrains TeamCity flaw exploited in the wild to steal dev credentials
 
-AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation decisions.Key takeawaysHeadline attention isn
+A critical authentication bypass in the popular JetBrains TeamCity CI/CD server is being exploited in the wild, with attackers able to intercept development credentials and access tokens passed to build agents during workflows. The flaw started being exploited within a day of public disclosure, high
 
-> **来源**: [A costly disconnect between marketed vulnerability disclosures and practical reality](https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality)  #Tenable Blog
+> **来源**: [JetBrains TeamCity flaw exploited in the wild to steal dev credentials](https://www.csoonline.com/article/4256998/jetbrains-teamcity-flaw-exploited-in-the-wild-to-steal-dev-credentials.html)  #CSO Online
 
-### 📰 2. Django urges immediate upgrades after discovery of high-severity RCE flaw
+### 📰 2. How CSOs can outrun the vulnerability tsunami
 
-The developers of Django, an open-source Python web framework, released security updates to address seven vulnerabilities, including two rated high severity. The project warned that applications accepting untrusted raster data through an affected model field could remain vulnerable to server-side re
+The patching backlog is not a new problem for security teams, but it is growing faster than ever. Microsoft’s 2026 Digital Defense Report found nearly 40,000 vulnerabilities were published in the first half of 2026, putting this year on track to roughly double 2025’s total. AI is a major driver behi
 
-> **来源**: [Django urges immediate upgrades after discovery of high-severity RCE flaw](https://www.csoonline.com/article/4256252/django-urges-immediate-upgrades-after-discovery-of-high-severity-rce-flaw.html)  #CSO Online
+> **来源**: [How CSOs can outrun the vulnerability tsunami](https://www.csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html)  #CSO Online
 
-### 📰 3. HPE patches multiple critical severity network security vulnerabilities
+### 📰 3. What one political campaign’s inbox says about email security
 
-HPE this week posted an advisory about multiple high- and critical-severity security vulnerabilities in its networking products, including two rated 10 in severity. The Tuesday advisory described 21 flaws involving HPE Networking Central On-Premises (COP) which are tracked as CVE-2026-137285 through
+Cybersecurity threats grow during election season. Political campaigns are particularly vulnerable. One of the main vectors of attack and biggest dangers has been email, because it’s a primary outreach channel that is essentially free to use and read by nearly everyone daily. With the quick pace of 
 
-> **来源**: [HPE patches multiple critical severity network security vulnerabilities](https://www.csoonline.com/article/4255949/hpe-patches-multiple-critical-severity-network-security-vulnerabilities.html)  #CSO Online
+> **来源**: [What one political campaign’s inbox says about email security](https://www.csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html)  #CSO Online
 
-### ⚠️ 4. CVE-2026-138438 [HIGH 7.3]
+### ⚠️ 4. CVE-2026-141591 [HIGH 8.6]
 
-A weakness has been identified in RackTables up to 0.22.0. This vulnerability affects the function init_config of the file wwwroot/inc/install.php of the component Installer. This manipulation of the argument mysql_username causes code injection. The attack can be initiated remotely. The exploit has
+mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp that fails to block IPv4-mapped IPv6 addresses. Attackers controlling URLs passed to fetch tools can use hex-form IPv6 literals, trailing-dot localhost, or *.localhost names
 
-> **来源**: [CVE-2026-138438 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-138438)  CVSS 7.3 HIGH · #NVD · #漏洞
+> **来源**: [CVE-2026-141591 [HIGH 8.6]](https://nvd.nist.gov/vuln/detail/CVE-2026-141591)  CVSS 8.6 HIGH · #NVD · #漏洞
 
-### 📰 5. Attackers hijack SoftwareOK downloads to spread a Python RAT and a native backdoor
+### ⚠️ 5. CVE-2026-141590 [HIGH 8.1]
 
-Attackers have compromised the official distribution and update channels for two Windows utilities developed by SoftwareOK, using trojanized installers to deliver a Python-based remote access trojan (RAT) and, on some compromised systems, a separate native backdoor. Microsoft’s threat intelligence t
+LimeSurvey 6.16.0 before 7.10.0 contains an authorization bypass vulnerability in the participant table restore function of Tokens.php that allows authenticated users to copy other surveys' participant tables. Attackers can post restoretable=Y with oldtable set to tokens_<victim survey id> to steal 
 
-> **来源**: [Attackers hijack SoftwareOK downloads to spread a Python RAT and a native backdoor](https://www.csoonline.com/article/4256263/attackers-hijack-softwareok-downloads-to-spread-a-python-rat-and-a-native-backdoor.html)  #CSO Online
+> **来源**: [CVE-2026-141590 [HIGH 8.1]](https://nvd.nist.gov/vuln/detail/CVE-2026-141590)  CVSS 8.1 HIGH · #NVD · #漏洞
 
-### ⚠️ 6. CVE-2026-139878 [HIGH 7]
+### 📰 6. Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients
 
-Cykooz fast_image_resize before 6.2.0 contains an integer overflow vulnerability in check_crop_box() that allows attackers to bypass crop box validation via unchecked u32 additions that wrap in release builds. Attackers supplying crop coordinates with very large width or height can cause iter_rows a
+VulnCheck said the first attacks came within 24 hours of public disclosures of the vulnerabilities. The post Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients appeared first on CyberScoop.
 
-> **来源**: [CVE-2026-139878 [HIGH 7]](https://nvd.nist.gov/vuln/detail/CVE-2026-139878)  CVSS 7 HIGH · #NVD · #漏洞
+> **来源**: [Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients](https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/)  #CyberScoop
 
-### ⚠️ 7. CVE-2026-139877 [HIGH 7.4]
+### 📰 7. DoorDash Hit by AI Attack, Customer Data Breached
 
-mysql2 before 3.25.0 contains an sql injection vulnerability in Connection.format() and Connection.escape() because quotes are always backslash-escaped regardless of session SQL mode. When NO_BACKSLASH_ESCAPES is enabled, attackers can pass crafted values through ? placeholders in connection.query()
+Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access
 
-> **来源**: [CVE-2026-139877 [HIGH 7.4]](https://nvd.nist.gov/vuln/detail/CVE-2026-139877)  CVSS 7.4 HIGH · #NVD · #漏洞
+> **来源**: [DoorDash Hit by AI Attack, Customer Data Breached](https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/)  #Infosecurity Magazine
 
-### ⚠️ 8. CVE-2026-139872 [HIGH 8.1]
+### 📰 8. Linux’s nearly 21-year-old Netfilter bug lets IPv6 traffic sneak past firewalls
 
-Armatiek XSLWeb through 4.2.0 contains a path traversal vulnerability in the unzip XPath extension function that allows attackers to write files outside the extraction directory via crafted archive entries. Attackers can supply archives with ../ sequences or absolute paths processed by ZipUtils.unzi
+A flaw sitting for over 20 years in the Linux kernel’s Netfilter connection-tracking (Conntrack) subsystem could let remote, unauthenticated attackers bypass firewall rules and reach otherwise inaccessible services. The vulnerability, tracked as CVE-2026-139281, stems from an integer truncation erro
 
-> **来源**: [CVE-2026-139872 [HIGH 8.1]](https://nvd.nist.gov/vuln/detail/CVE-2026-139872)  CVSS 8.1 HIGH · #NVD · #漏洞
+> **来源**: [Linux’s nearly 21-year-old Netfilter bug lets IPv6 traffic sneak past firewalls](https://www.csoonline.com/article/4256844/linuxs-nearly-21-year-old-netfilter-bug-lets-ipv6-traffic-sneak-past-firewalls.html)  #CSO Online
 
-### 📰 9. Ransomware Attacks Hit Record Monthly High in November
+### 📰 9. Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians
 
-Comparitech recorded 1122 claimed ransomware attacks in November, a 7.4% increase from October, with N0n emerging as the most active group
+Woolworths Group disclosed a cyber incident on December 4, warning customers that personal details and rewards points balances may have been breached
 
-> **来源**: [Ransomware Attacks Hit Record Monthly High in November](https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/)  #Infosecurity Magazine
+> **来源**: [Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians](https://www.infosecurity-magazine.com/news/woolworths-attack-personal/)  #Infosecurity Magazine
 
-### 📰 10. ‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption
+### 📰 10. Smashing Security podcast #495: How a man woke up from surgery to a text from his knee
 
-Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.
+You wake up from knee surgery, still woozy on painkillers, and your phone starts buzzing. The messages are from your new knee. Well, from the company that made it, and they'd like you to set it up. What exactly did the surgeon put in there? Meanwhile, we look at the cyber attack on the UK's Departme
 
-> **来源**: [‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption](https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/)  #Wired Security
+> **来源**: [Smashing Security podcast #495: How a man woke up from surgery to a text from his knee](https://grahamcluley.com/smashing-security-podcast-495/)  #Graham Cluley
 
 ---
 
