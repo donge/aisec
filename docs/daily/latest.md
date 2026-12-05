@@ -1,68 +1,68 @@
-# 🤖🔒 AI+安全日报 | 2026-12-05
+# 🤖🔒 AI+安全日报 | 2026-12-06
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. JetBrains TeamCity flaw exploited in the wild to steal dev credentials
+### 📰 1. Attackers exploiting an Acronis backup flaw that allows unauthenticated access
 
-A critical authentication bypass in the popular JetBrains TeamCity CI/CD server is being exploited in the wild, with attackers able to intercept development credentials and access tokens passed to build agents during workflows. The flaw started being exploited within a day of public disclosure, high
+A new Acronis flaw signals that the backup system intended to save an organization could also hand attackers a roadmap to its entire infrastructure. The cybersecurity company has disclosed an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extensions. Tracked 
 
-> **来源**: [JetBrains TeamCity flaw exploited in the wild to steal dev credentials](https://www.csoonline.com/article/4256998/jetbrains-teamcity-flaw-exploited-in-the-wild-to-steal-dev-credentials.html)  #CSO Online
+> **来源**: [Attackers exploiting an Acronis backup flaw that allows unauthenticated access](https://www.csoonline.com/article/4257005/attackers-exploiting-an-acronis-backup-flaw-that-allows-unauthenticated-access.html)  #CSO Online
 
-### 📰 2. How CSOs can outrun the vulnerability tsunami
+### 📰 2. Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed
 
-The patching backlog is not a new problem for security teams, but it is growing faster than ever. Microsoft’s 2026 Digital Defense Report found nearly 40,000 vulnerabilities were published in the first half of 2026, putting this year on track to roughly double 2025’s total. AI is a major driver behi
+Hackers have stolen names, dates of birth, addresses and more from a Woolworths database holding up to 14 million Everyday Rewards members' details. Read more in my article on the Hot for Security blog.
 
-> **来源**: [How CSOs can outrun the vulnerability tsunami](https://www.csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html)  #CSO Online
+> **来源**: [Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed](https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed)  #Graham Cluley
 
-### 📰 3. What one political campaign’s inbox says about email security
+### 📰 3. NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs
 
-Cybersecurity threats grow during election season. Political campaigns are particularly vulnerable. One of the main vectors of attack and biggest dangers has been email, because it’s a primary outreach channel that is essentially free to use and read by nearly everyone daily. With the quick pace of 
+The US National Security Agency has told owners, operators and vendors of national security systems to “immediately accelerate” their move to post-quantum cryptography, citing recent discoveries disclosed by frontier AI companies that affect some cryptographic systems in use today. The agency said d
 
-> **来源**: [What one political campaign’s inbox says about email security](https://www.csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html)  #CSO Online
+> **来源**: [NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs](https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html)  #CSO Online
 
-### ⚠️ 4. CVE-2026-141591 [HIGH 8.6]
+### 📰 4. NSA urges faster move to quantum-resistant encryption
 
-mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp that fails to block IPv4-mapped IPv6 addresses. Attackers controlling URLs passed to fetch tools can use hex-form IPv6 literals, trailing-dot localhost, or *.localhost names
+Officials say there is no immediate threat, but researchers expect attacks to improve, and the episode has made agility, not faith in any single algorithm, the real measure of readiness. The post NSA urges faster move to quantum-resistant encryption appeared first on CyberScoop.
 
-> **来源**: [CVE-2026-141591 [HIGH 8.6]](https://nvd.nist.gov/vuln/detail/CVE-2026-141591)  CVSS 8.6 HIGH · #NVD · #漏洞
+> **来源**: [NSA urges faster move to quantum-resistant encryption](https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/)  #CyberScoop
 
-### ⚠️ 5. CVE-2026-141590 [HIGH 8.1]
+### 📰 5. Your Android’s best security feature just got a big update – how to get it
 
-LimeSurvey 6.16.0 before 7.10.0 contains an authorization bypass vulnerability in the participant table restore function of Tokens.php that allows authenticated users to copy other surveys' participant tables. Attackers can post restoretable=Y with oldtable set to tokens_<victim survey id> to steal 
+With the December Android 17 update, Google enhanced its Advanced Protection feature to better safeguard your device against scammers and other threats. Here’s what’s new.
 
-> **来源**: [CVE-2026-141590 [HIGH 8.1]](https://nvd.nist.gov/vuln/detail/CVE-2026-141590)  CVSS 8.1 HIGH · #NVD · #漏洞
+> **来源**: [Your Android’s best security feature just got a big update – how to get it](https://www.zdnet.com/tech/android-17-advanced-protection-update-security-feature/)  #ZDNet Security
 
-### 📰 6. Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients
+### 📰 6. Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems
 
-VulnCheck said the first attacks came within 24 hours of public disclosures of the vulnerabilities. The post Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients appeared first on CyberScoop.
+We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42.
 
-> **来源**: [Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients](https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/)  #CyberScoop
+> **来源**: [Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems](https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/)  #Unit 42
 
-### 📰 7. DoorDash Hit by AI Attack, Customer Data Breached
+### 📰 7. Anthropic’s AI-driven cryptography breakthrough puts enterprise crypto-agility to the test
 
-Food delivery giant DoorDash said customer contact details and some delivery information was accessed after attackers use AI tools to gain initial access
+Anthropic has disclosed a quantum algorithm that challenges theoretical security assumptions behind two US post-quantum cryptography standards, though a newly formed group of cryptographers said the findings do not compromise either standard. Before Anthropic released its research, speculation had c
 
-> **来源**: [DoorDash Hit by AI Attack, Customer Data Breached](https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/)  #Infosecurity Magazine
+> **来源**: [Anthropic’s AI-driven cryptography breakthrough puts enterprise crypto-agility to the test](https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html)  #CSO Online
 
-### 📰 8. Linux’s nearly 21-year-old Netfilter bug lets IPv6 traffic sneak past firewalls
+### 📰 8. F5 to buy AI agent security firm Zenity for about $700 million
 
-A flaw sitting for over 20 years in the Linux kernel’s Netfilter connection-tracking (Conntrack) subsystem could let remote, unauthenticated attackers bypass firewall rules and reach otherwise inaccessible services. The vulnerability, tracked as CVE-2026-139281, stems from an integer truncation erro
+F5 said Thursday it will acquire Zenity, a New York-based company specializing in AI agent security, for approximately $700 million, pairing two approaches to securing software that acts on its own. AI agents plan with a model, then call APIs, tools and other agents, often with an employee’s authori
 
-> **来源**: [Linux’s nearly 21-year-old Netfilter bug lets IPv6 traffic sneak past firewalls](https://www.csoonline.com/article/4256844/linuxs-nearly-21-year-old-netfilter-bug-lets-ipv6-traffic-sneak-past-firewalls.html)  #CSO Online
+> **来源**: [F5 to buy AI agent security firm Zenity for about $700 million](https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/)  #CyberScoop
 
-### 📰 9. Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians
+### 📰 9. Microsoft 365 attackers are bypassing password resets by registering their own rogue devices
 
-Woolworths Group disclosed a cyber incident on December 4, warning customers that personal details and rewards points balances may have been breached
+A new phishing campaign targeting Microsoft 365 is giving attackers something more valuable than stolen passwords: Persistent access that can survive a reset. Researchers at managed detection and response (MDR) company Huntress have identified an active device code phishing campaign that registered 
 
-> **来源**: [Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians](https://www.infosecurity-magazine.com/news/woolworths-attack-personal/)  #Infosecurity Magazine
+> **来源**: [Microsoft 365 attackers are bypassing password resets by registering their own rogue devices](https://www.csoonline.com/article/4256610/microsoft-365-attackers-are-bypassing-password-resets-by-registering-their-own-rogue-devices.html)  #CSO Online
 
-### 📰 10. Smashing Security podcast #495: How a man woke up from surgery to a text from his knee
+### 📰 10. Lunex Stealer Targets European Hospitality With New Script Chain
 
-You wake up from knee surgery, still woozy on painkillers, and your phone starts buzzing. The messages are from your new knee. Well, from the company that made it, and they'd like you to set it up. What exactly did the surgeon put in there? Meanwhile, we look at the cyber attack on the UK's Departme
+ThreatDown finds Lunex Stealer swapping MSI installers for a five-stage script chain
 
-> **来源**: [Smashing Security podcast #495: How a man woke up from surgery to a text from his knee](https://grahamcluley.com/smashing-security-podcast-495/)  #Graham Cluley
+> **来源**: [Lunex Stealer Targets European Hospitality With New Script Chain](https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/)  #Infosecurity Magazine
 
 ---
 
