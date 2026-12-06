@@ -1,69 +1,69 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2026-12-06
+# 🤖🔒 AI+安全日报 | 2026-12-07
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. Attackers exploiting an Acronis backup flaw that allows unauthenticated access
+### ⚠️ 1. CVE-2026-144446 [HIGH 7.8] 🔬
 
-A new Acronis flaw signals that the backup system intended to save an organization could also hand attackers a roadmap to its entire infrastructure. The cybersecurity company has disclosed an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extensions. Tracked 
+bitproto before 1.3.3 contains a code injection vulnerability that allows attackers to inject code into generated sources by embedding double quotes in .bitproto string constants. Attackers can supply a crafted schema whose constant closes the literal in the generated _bp.py module, executing Python
 
-> **来源**: [Attackers exploiting an Acronis backup flaw that allows unauthenticated access](https://www.csoonline.com/article/4257005/attackers-exploiting-an-acronis-backup-flaw-that-allows-unauthenticated-access.html)  #CSO Online
+> **来源**: [CVE-2026-144446 [HIGH 7.8] 🔬](https://nvd.nist.gov/vuln/detail/CVE-2026-144446)  CVSS 7.8 HIGH · #NVD · #漏洞
 
-### 📰 2. Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed
+### ⚠️ 2. CVE-2026-144451 [HIGH 7.8]
 
-Hackers have stolen names, dates of birth, addresses and more from a Woolworths database holding up to 14 million Everyday Rewards members' details. Read more in my article on the Hot for Security blog.
+VIP (vip-hci) through 2.1.2 contains an unsafe deserialization vulnerability in Saveable.load that allows attackers to execute code by supplying crafted .npz files loaded with allow_pickle enabled. Attackers can embed a pickle __reduce__ payload in the _vip_object member that runs before class-name 
 
-> **来源**: [Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed](https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed)  #Graham Cluley
+> **来源**: [CVE-2026-144451 [HIGH 7.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-144451)  CVSS 7.8 HIGH · #NVD · #漏洞
 
-### 📰 3. NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs
+### ⚠️ 3. CVE-2026-144450 [HIGH 7.8]
 
-The US National Security Agency has told owners, operators and vendors of national security systems to “immediately accelerate” their move to post-quantum cryptography, citing recent discoveries disclosed by frontier AI companies that affect some cryptographic systems in use today. The agency said d
+galpy through 1.12.2 contains an insecure deserialization vulnerability that allows attackers to execute code by supplying a crafted pickle file loaded via the savefilename argument. Attackers can provide a malicious shared plot cache that plotPotentials, plotRotcurve, or similar functions unpickle 
 
-> **来源**: [NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs](https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html)  #CSO Online
+> **来源**: [CVE-2026-144450 [HIGH 7.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-144450)  CVSS 7.8 HIGH · #NVD · #漏洞
 
-### 📰 4. NSA urges faster move to quantum-resistant encryption
+### ⚠️ 4. CVE-2026-144449 [HIGH 7.8]
 
-Officials say there is no immediate threat, but researchers expect attacks to improve, and the episode has made agility, not faith in any single algorithm, the real measure of readiness. The post NSA urges faster move to quantum-resistant encryption appeared first on CyberScoop.
+NNPDF EKO through 0.15.8 contains a path traversal vulnerability in EKO.read that allows attackers to write files outside the extraction directory via symbolic link tar members. Attackers can supply a crafted EKO tarball whose safe_extractall check ignores link targets, planting files like usercusto
 
-> **来源**: [NSA urges faster move to quantum-resistant encryption](https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/)  #CyberScoop
+> **来源**: [CVE-2026-144449 [HIGH 7.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-144449)  CVSS 7.8 HIGH · #NVD · #漏洞
 
-### 📰 5. Your Android’s best security feature just got a big update – how to get it
+### 📰 5. OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’
 
-With the December Android 17 update, Google enhanced its Advanced Protection feature to better safeguard your device against scammers and other threats. Here’s what’s new.
+The joint statement strongly suggests that a cryptography apocalypse is not imminent, but the companies still recommended faster post-quantum migration. The post OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’ appeared first on CyberScoop.
 
-> **来源**: [Your Android’s best security feature just got a big update – how to get it](https://www.zdnet.com/tech/android-17-advanced-protection-update-security-feature/)  #ZDNet Security
+> **来源**: [OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/)  #CyberScoop
 
-### 📰 6. Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems
+### 📰 6. AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes
 
-We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42.
+An attacker targeted Perplexity’s infrastructure using Cairn, an AI-driven offensive tool
 
-> **来源**: [Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems](https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/)  #Unit 42
+> **来源**: [AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes](https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/)  #Infosecurity Magazine
 
-### 📰 7. Anthropic’s AI-driven cryptography breakthrough puts enterprise crypto-agility to the test
+### 📰 7. House Dems foreshadow an aggressive tone on AI, regulation
 
-Anthropic has disclosed a quantum algorithm that challenges theoretical security assumptions behind two US post-quantum cryptography standards, though a newly formed group of cryptographers said the findings do not compromise either standard. Before Anthropic released its research, speculation had c
+While Democrats signal a desire for new security guardrails on AI companies in response to agentic hacks, Republicans complain the feds aren’t enforcing laws already on the books. The post House Dems foreshadow an aggressive tone on AI, regulation appeared first on CyberScoop.
 
-> **来源**: [Anthropic’s AI-driven cryptography breakthrough puts enterprise crypto-agility to the test](https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html)  #CSO Online
+> **来源**: [House Dems foreshadow an aggressive tone on AI, regulation](https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/)  #CyberScoop
 
-### 📰 8. F5 to buy AI agent security firm Zenity for about $700 million
+### 📰 8. DevGating PyPI Malware Hides Until it Reaches Developers
 
-F5 said Thursday it will acquire Zenity, a New York-based company specializing in AI agent security, for approximately $700 million, pairing two approaches to securing software that acts on its own. AI agents plan with a model, then call APIs, tools and other agents, often with an employee’s authori
+PyPI malware campaign hides its payload until a developer's own dependencies unlock it
 
-> **来源**: [F5 to buy AI agent security firm Zenity for about $700 million](https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/)  #CyberScoop
+> **来源**: [DevGating PyPI Malware Hides Until it Reaches Developers](https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/)  #Infosecurity Magazine
 
-### 📰 9. Microsoft 365 attackers are bypassing password resets by registering their own rogue devices
+### 📰 9. CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes
 
-A new phishing campaign targeting Microsoft 365 is giving attackers something more valuable than stolen passwords: Persistent access that can survive a reset. Researchers at managed detection and response (MDR) company Huntress have identified an active device code phishing campaign that registered 
+Microsoft assessed that the AOF CyberStrikeAI sped up the operation and allowed attackers to adapt quickly during an attack on an Internet Service Provider
 
-> **来源**: [Microsoft 365 attackers are bypassing password resets by registering their own rogue devices](https://www.csoonline.com/article/4256610/microsoft-365-attackers-are-bypassing-password-resets-by-registering-their-own-rogue-devices.html)  #CSO Online
+> **来源**: [CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes](https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/)  #Infosecurity Magazine
 
-### 📰 10. Lunex Stealer Targets European Hospitality With New Script Chain
+### 📰 10. How to charm your CFO on cybersecurity ROI
 
-ThreatDown finds Lunex Stealer swapping MSI installers for a five-stage script chain
+Proving the ROI of cybersecurity investments has long been a challenge for security leaders. Unfortunately, some industry observers say, that problem appears to be getting worse. According to KPMG, barely a third of enterprise CISOs “have confidence in demonstrating cybersecurity investment ROI to t
 
-> **来源**: [Lunex Stealer Targets European Hospitality With New Script Chain](https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/)  #Infosecurity Magazine
+> **来源**: [How to charm your CFO on cybersecurity ROI](https://www.csoonline.com/article/4250537/how-to-charm-your-cfo-on-cybersecurity-roi.html)  #CSO Online
 
 ---
 
