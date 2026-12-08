@@ -1,69 +1,69 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2026-12-07
+# 🤖🔒 AI+安全日报 | 2026-12-08
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### ⚠️ 1. CVE-2026-144446 [HIGH 7.8] 🔬
+### 📰 1. Microsoft warns of actively exploited Exchange Server OWA vulnerability
 
-bitproto before 1.3.3 contains a code injection vulnerability that allows attackers to inject code into generated sources by embedding double quotes in .bitproto string constants. Attackers can supply a crafted schema whose constant closes the literal in the generated _bp.py module, executing Python
+Attackers are exploiting a zero-day vulnerability in Microsoft Exchange Server’s Outlook Web Access (OWA) to run malicious JavaScript in victims’ browsers and hijack their email sessions. While working on a full patch, Microsoft urges Exchange admins to reapply the emergency mitigation it issued in 
 
-> **来源**: [CVE-2026-144446 [HIGH 7.8] 🔬](https://nvd.nist.gov/vuln/detail/CVE-2026-144446)  CVSS 7.8 HIGH · #NVD · #漏洞
+> **来源**: [Microsoft warns of actively exploited Exchange Server OWA vulnerability](https://www.csoonline.com/article/4257645/microsoft-warns-of-actively-exploited-exchange-server-owa-vulnerability.html)  #CSO Online
 
-### ⚠️ 2. CVE-2026-144451 [HIGH 7.8]
+### 📰 2. CISA sounds the alarm on exploited Azure and PingIDM flaws
 
-VIP (vip-hci) through 2.1.2 contains an unsafe deserialization vulnerability in Saveable.load that allows attackers to execute code by supplying crafted .npz files loaded with allow_pickle enabled. Attackers can embed a pickle __reduce__ payload in the _vip_object member that runs before class-name 
+Microsoft has remediated a critical Azure API Management vulnerability that attackers exploited to access sensitive customer secrets, prompting the US Cybersecurity and Infrastructure Security Agency (CISA) to add the flaw to its Known Exploited Vulnerabilities catalog alongside two severe Ping Iden
 
-> **来源**: [CVE-2026-144451 [HIGH 7.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-144451)  CVSS 7.8 HIGH · #NVD · #漏洞
+> **来源**: [CISA sounds the alarm on exploited Azure and PingIDM flaws](https://www.csoonline.com/article/4257305/cisa-sounds-the-alarm-on-exploited-azure-and-pingidm-flaws.html)  #CSO Online
 
-### ⚠️ 3. CVE-2026-144450 [HIGH 7.8]
+### 📰 3. TeamViewer’s critical RCE flaw could give attackers the keys to the enterprise
 
-galpy through 1.12.2 contains an insecure deserialization vulnerability that allows attackers to execute code by supplying a crafted pickle file loaded via the savefilename argument. Attackers can provide a malicious shared plot cache that plotPotentials, plotRotcurve, or similar functions unpickle 
+Remote access is meant to simplify collaboration and make support easier, but sometimes it can unintentionally let attackers in as well. TeamViewer customers are facing this unfortunate reality: The Germany-headquartered remote access company has disclosed a critical severity, a 10-out-of-10 rated v
 
-> **来源**: [CVE-2026-144450 [HIGH 7.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-144450)  CVSS 7.8 HIGH · #NVD · #漏洞
+> **来源**: [TeamViewer’s critical RCE flaw could give attackers the keys to the enterprise](https://www.csoonline.com/article/4257731/teamviewers-critical-rce-flaw-could-give-attackers-the-keys-to-the-enterprise.html)  #CSO Online
 
-### ⚠️ 4. CVE-2026-144449 [HIGH 7.8]
+### 📰 4. Don't wait for the patch: how to find your risk before vendor coverage arrives
 
-NNPDF EKO through 0.15.8 contains a path traversal vulnerability in EKO.read that allows attackers to write files outside the extraction directory via symbolic link tar members. Attackers can supply a crafted EKO tarball whose safe_extractall check ignores link targets, planting files like usercusto
+Plugins confirm you’re vulnerable, and exposure data tells you where to start. Here’s a 24-hour playbook after vulnerability disclosure.Key takeawaysStart with “where does this software run?” Software inventory, attack surface data, and cloud emerging threats views let you act the day of a vulnerabi
 
-> **来源**: [CVE-2026-144449 [HIGH 7.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-144449)  CVSS 7.8 HIGH · #NVD · #漏洞
+> **来源**: [Don't wait for the patch: how to find your risk before vendor coverage arrives](https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk)  #Tenable Blog
 
-### 📰 5. OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’
+### 📰 5. FBI: Automate response to AI attacks first, review actions later
 
-The joint statement strongly suggests that a cryptography apocalypse is not imminent, but the companies still recommended faster post-quantum migration. The post OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’ appeared first on CyberScoop.
+The US Federal Bureau of Investigation (FBI) on Saturday published an advisory encouraging CISOs to automate their response to AI-fueled attacks and to only have humans review activities afterwards. Although this concept has been discussed in cybersecurity circles for more than a year, this appears 
 
-> **来源**: [OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’](https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/)  #CyberScoop
+> **来源**: [FBI: Automate response to AI attacks first, review actions later](https://www.csoonline.com/article/4257593/fbi-automate-response-to-ai-attacks-first-review-actions-later.html)  #CSO Online
 
-### 📰 6. AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes
+### ⚠️ 6. CVE-2026-144912 [HIGH 7.3]
 
-An attacker targeted Perplexity’s infrastructure using Cairn, an AI-driven offensive tool
+A vulnerability was detected in SourceCodester Online Clothing Store 1.0. This vulnerability affects unknown code of the file check.php. Performing a manipulation of the argument hello results in sql injection. The attack is possible to be carried out remotely. The exploit is now public and may be u
 
-> **来源**: [AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes](https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/)  #Infosecurity Magazine
+> **来源**: [CVE-2026-144912 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-144912)  CVSS 7.3 HIGH · #NVD · #漏洞
 
-### 📰 7. House Dems foreshadow an aggressive tone on AI, regulation
+### 📰 7. Apereo hacks show how hard an experienced hacker can go with open-source AI tools
 
-While Democrats signal a desire for new security guardrails on AI companies in response to agentic hacks, Republicans complain the feds aren’t enforcing laws already on the books. The post House Dems foreshadow an aggressive tone on AI, regulation appeared first on CyberScoop.
+Exclusive research from CrowdStrike reveals how an AI-assisted campaign breached three organizations in five days - getting better every time via human feedback. The post Apereo hacks show how hard an experienced hacker can go with open-source AI tools appeared first on CyberScoop.
 
-> **来源**: [House Dems foreshadow an aggressive tone on AI, regulation](https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/)  #CyberScoop
+> **来源**: [Apereo hacks show how hard an experienced hacker can go with open-source AI tools](https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/)  #CyberScoop
 
-### 📰 8. DevGating PyPI Malware Hides Until it Reaches Developers
+### 📰 8. The FBI wants machine-speed defense. Can you trust the machine?
 
-PyPI malware campaign hides its payload until a developer's own dependencies unlock it
+Countershift asks organizations to move faster against AI attacks, but speed without accuracy just breaks things faster. The post The FBI wants machine-speed defense. Can you trust the machine? appeared first on CyberScoop.
 
-> **来源**: [DevGating PyPI Malware Hides Until it Reaches Developers](https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/)  #Infosecurity Magazine
+> **来源**: [The FBI wants machine-speed defense. Can you trust the machine?](https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/)  #CyberScoop
 
-### 📰 9. CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes
+### 📰 9. Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence
 
-Microsoft assessed that the AOF CyberStrikeAI sped up the operation and allowed attackers to adapt quickly during an attack on an Internet Service Provider
+A critical zero-day in on-premises instances of Microsoft Exchange Server Subscription Edition (SE) is being exploited while the patch is still pending release
 
-> **来源**: [CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes](https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/)  #Infosecurity Magazine
+> **来源**: [Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence](https://www.infosecurity-magazine.com/news/microsoft-exchange-server/)  #Infosecurity Magazine
 
-### 📰 10. How to charm your CFO on cybersecurity ROI
+### 📰 10. Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions
 
-Proving the ROI of cybersecurity investments has long been a challenge for security leaders. Unfortunately, some industry observers say, that problem appears to be getting worse. According to KPMG, barely a third of enterprise CISOs “have confidence in demonstrating cybersecurity investment ROI to t
+Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions appeared first on Unit 42.
 
-> **来源**: [How to charm your CFO on cybersecurity ROI](https://www.csoonline.com/article/4250537/how-to-charm-your-cfo-on-cybersecurity-roi.html)  #CSO Online
+> **来源**: [Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions](https://unit42.paloaltonetworks.com/incident-response-tipping-point/)  #Unit 42
 
 ---
 
