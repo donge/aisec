@@ -1,69 +1,69 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2026-12-08
+# 🤖🔒 AI+安全日报 | 2026-12-09
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. Microsoft warns of actively exploited Exchange Server OWA vulnerability
+### 📰 1. Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
 
-Attackers are exploiting a zero-day vulnerability in Microsoft Exchange Server’s Outlook Web Access (OWA) to run malicious JavaScript in victims’ browsers and hijack their email sessions. While working on a full patch, Microsoft urges Exchange admins to reapply the emergency mitigation it issued in 
+Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v
 
-> **来源**: [Microsoft warns of actively exploited Exchange Server OWA vulnerability](https://www.csoonline.com/article/4257645/microsoft-warns-of-actively-exploited-exchange-server-owa-vulnerability.html)  #CSO Online
+> **来源**: [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)  #Krebs on Security
 
-### 📰 2. CISA sounds the alarm on exploited Azure and PingIDM flaws
+### 📰 2. UN refugee agency pleads with hackers not to release health data of 140,000 people
 
-Microsoft has remediated a critical Azure API Management vulnerability that attackers exploited to access sensitive customer secrets, prompting the US Cybersecurity and Infrastructure Security Agency (CISA) to add the flaw to its Known Exploited Vulnerabilities catalog alongside two severe Ping Iden
+The United Nations' refugee agency has confirmed that hackers managed to breach its systems, and gained unauthorised access to the personal details of approximately 660,000 people in 11 countries. And if that wasn't bad enough, around 140,000 of those affected are said to have had sensitive health i
 
-> **来源**: [CISA sounds the alarm on exploited Azure and PingIDM flaws](https://www.csoonline.com/article/4257305/cisa-sounds-the-alarm-on-exploited-azure-and-pingidm-flaws.html)  #CSO Online
+> **来源**: [UN refugee agency pleads with hackers not to release health data of 140,000 people](https://www.bitdefender.com/en-us/blog/hotforsecurity/un-refugee-hackers-release-health-data-140-000-people)  #Graham Cluley
 
-### 📰 3. TeamViewer’s critical RCE flaw could give attackers the keys to the enterprise
+### 📰 3. One email could plant a rogue osTicket admin, and the patch won’t evict it
 
-Remote access is meant to simplify collaboration and make support easier, but sometimes it can unintentionally let attackers in as well. TeamViewer customers are facing this unfortunate reality: The Germany-headquartered remote access company has disclosed a critical severity, a 10-out-of-10 rated v
+A single email to an osTicket help desk could allow an unauthenticated attacker to plant code in a support ticket and use a staff member’s session to create a rogue administrator account that remains active even after the malicious ticket is deleted, according to research shared exclusively with CSO
 
-> **来源**: [TeamViewer’s critical RCE flaw could give attackers the keys to the enterprise](https://www.csoonline.com/article/4257731/teamviewers-critical-rce-flaw-could-give-attackers-the-keys-to-the-enterprise.html)  #CSO Online
+> **来源**: [One email could plant a rogue osTicket admin, and the patch won’t evict it](https://www.csoonline.com/article/4257936/one-email-could-plant-a-rogue-osticket-admin-and-the-patch-wont-evict-it.html)  #CSO Online
 
-### 📰 4. Don't wait for the patch: how to find your risk before vendor coverage arrives
+### 📰 4. Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool
 
-Plugins confirm you’re vulnerable, and exposure data tells you where to start. Here’s a 24-hour playbook after vulnerability disclosure.Key takeawaysStart with “where does this software run?” Software inventory, attack surface data, and cloud emerging threats views let you act the day of a vulnerabi
+The attacker likely used large language models to adapt to its environment at machine speed, while retaining human control of key commands
 
-> **来源**: [Don't wait for the patch: how to find your risk before vendor coverage arrives](https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk)  #Tenable Blog
+> **来源**: [Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool](https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/)  #Infosecurity Magazine
 
-### 📰 5. FBI: Automate response to AI attacks first, review actions later
+### 📰 5. Why the HashiCorp breach is more dangerous than a source-code compromise
 
-The US Federal Bureau of Investigation (FBI) on Saturday published an advisory encouraging CISOs to automate their response to AI-fueled attacks and to only have humans review activities afterwards. Although this concept has been discussed in cybersecurity circles for more than a year, this appears 
+Attackers have compromised two automated accounts belonging to HashiCorp and used them to steal credentials from the company’s software development and release infrastructure, potentially putting users of Terraform, Vault, and other products at risk. The attackers used the accounts to push malicious
 
-> **来源**: [FBI: Automate response to AI attacks first, review actions later](https://www.csoonline.com/article/4257593/fbi-automate-response-to-ai-attacks-first-review-actions-later.html)  #CSO Online
+> **来源**: [Why the HashiCorp breach is more dangerous than a source-code compromise](https://www.csoonline.com/article/4257890/why-the-hashicorp-breach-is-more-dangerous-than-a-source-code-compromise.html)  #CSO Online
 
-### ⚠️ 6. CVE-2026-144912 [HIGH 7.3]
+### ⚠️ 6. CVE-2026-145581 [HIGH 8.8]
 
-A vulnerability was detected in SourceCodester Online Clothing Store 1.0. This vulnerability affects unknown code of the file check.php. Performing a manipulation of the argument hello results in sql injection. The attack is possible to be carried out remotely. The exploit is now public and may be u
+Dockhand before 1.0.43 contains a missing authorization vulnerability in the server.js WebSocket terminal handler that allows low-privilege users to bypass the containers:exec permission check. Attackers with any environment role can open a WebSocket upgrade to /api/containers/{id}/exec with user=ro
 
-> **来源**: [CVE-2026-144912 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-144912)  CVSS 7.3 HIGH · #NVD · #漏洞
+> **来源**: [CVE-2026-145581 [HIGH 8.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-145581)  CVSS 8.8 HIGH · #NVD · #漏洞
 
-### 📰 7. Apereo hacks show how hard an experienced hacker can go with open-source AI tools
+### 📰 7. Iranian hacking group displays bomb threats on US jail inmates’ tablets
 
-Exclusive research from CrowdStrike reveals how an AI-assisted campaign breached three organizations in five days - getting better every time via human feedback. The post Apereo hacks show how hard an experienced hacker can go with open-source AI tools appeared first on CyberScoop.
+An Iran-linked hacking group has displayed bomb threats on inmates' tablets in US jails, and handed over 130GB of allegedly stolen data, including private calls, text messages and body-camera footage. Read more in my article on the Hot for Security blog.
 
-> **来源**: [Apereo hacks show how hard an experienced hacker can go with open-source AI tools](https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/)  #CyberScoop
+> **来源**: [Iranian hacking group displays bomb threats on US jail inmates’ tablets](https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hacking-group-bomb-threats-us-jail)  #Graham Cluley
 
-### 📰 8. The FBI wants machine-speed defense. Can you trust the machine?
+### 📰 8. Meta debuts WhatsApp scam alerts, powered by machine learning
 
-Countershift asks organizations to move faster against AI attacks, but speed without accuracy just breaks things faster. The post The FBI wants machine-speed defense. Can you trust the machine? appeared first on CyberScoop.
+The optional feature prioritizes user control, no content leaving a device and no automatic reporting, the company said. The post Meta debuts WhatsApp scam alerts, powered by machine learning appeared first on CyberScoop.
 
-> **来源**: [The FBI wants machine-speed defense. Can you trust the machine?](https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/)  #CyberScoop
+> **来源**: [Meta debuts WhatsApp scam alerts, powered by machine learning](https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning/)  #CyberScoop
 
-### 📰 9. Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence
+### 📰 9. Announcing the 2027 CSO Hall of Fame honorees
 
-A critical zero-day in on-premises instances of Microsoft Exchange Server Subscription Edition (SE) is being exploited while the patch is still pending release
+Now entering its ninth year, the CSO Hall of Fame spotlights outstanding leaders who have significantly contributed to the practice of information risk management and security. This award honors trailblazers (security leaders with 10+ years in a CSO, CISO or other C-level security position) whose ca
 
-> **来源**: [Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence](https://www.infosecurity-magazine.com/news/microsoft-exchange-server/)  #Infosecurity Magazine
+> **来源**: [Announcing the 2027 CSO Hall of Fame honorees](https://www.csoonline.com/article/568125/cso-hall-of-fame-honorees.html)  #CSO Online
 
-### 📰 10. Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions
+### 📰 10. Australia Post Breach Hits Five Million Customers and Staff
 
-Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions appeared first on Unit 42.
+Australia Post said details on about five million customers and 335,000 staff were accessed
 
-> **来源**: [Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions](https://unit42.paloaltonetworks.com/incident-response-tipping-point/)  #Unit 42
+> **来源**: [Australia Post Breach Hits Five Million Customers and Staff](https://www.infosecurity-magazine.com/news/australia-post-breach/)  #Infosecurity Magazine
 
 ---
 
