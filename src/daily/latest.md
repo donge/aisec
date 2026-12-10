@@ -1,69 +1,69 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2026-12-09
+# 🤖🔒 AI+安全日报 | 2026-12-10
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
+### 📰 1. CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework
 
-Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v
+NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and security vendors report exploitation in the wild.Change logUpdat
 
-> **来源**: [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)  #Krebs on Security
+> **来源**: [CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework](https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework)  #Tenable Blog
 
-### 📰 2. UN refugee agency pleads with hackers not to release health data of 140,000 people
+### 📰 2. Critical Microsoft ‘NemesIIS’ flaw exploited broadly hours after patch
 
-The United Nations' refugee agency has confirmed that hackers managed to breach its systems, and gained unauthorised access to the personal details of approximately 660,000 people in 11 countries. And if that wasn't bad enough, around 140,000 of those affected are said to have had sensitive health i
+Attackers began exploiting a critical vulnerability in Microsoft’s IIS web server platform hours after Microsoft released patches for it Tuesday. Within a day, security experts have observed command execution through this flaw on almost 1,600 servers across more than 1,400 organizations. The vulnera
 
-> **来源**: [UN refugee agency pleads with hackers not to release health data of 140,000 people](https://www.bitdefender.com/en-us/blog/hotforsecurity/un-refugee-hackers-release-health-data-140-000-people)  #Graham Cluley
+> **来源**: [Critical Microsoft ‘NemesIIS’ flaw exploited broadly hours after patch](https://www.csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html)  #CSO Online
 
-### 📰 3. One email could plant a rogue osTicket admin, and the patch won’t evict it
+### 📰 3. LawfulRAT turns your Mac into a hidden remote workstation
 
-A single email to an osTicket help desk could allow an unauthenticated attacker to plant code in a support ticket and use a staff member’s session to create a rogue administrator account that remains active even after the malicious ticket is deleted, according to research shared exclusively with CSO
+Mac users need to watch out for a new remote access trojan that poses as a TradingView installer. The RAT can read credentials, steal sensitive files, and give attackers control of the victim’s desktop and browser sessions. The malware does all that without displaying anything on the user’s screen, 
 
-> **来源**: [One email could plant a rogue osTicket admin, and the patch won’t evict it](https://www.csoonline.com/article/4257936/one-email-could-plant-a-rogue-osticket-admin-and-the-patch-wont-evict-it.html)  #CSO Online
+> **来源**: [LawfulRAT turns your Mac into a hidden remote workstation](https://www.csoonline.com/article/4258467/lawfulrat-turns-your-mac-into-a-hidden-remote-workstation.html)  #CSO Online
 
-### 📰 4. Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool
+### 📰 4. Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses
 
-The attacker likely used large language models to adapt to its environment at machine speed, while retaining human control of key commands
+Attackers manipulated GitHub’s popularity metrics to lure users into downloading credential-stealing malware in a campaign involving more than 3,500 repositories, cybersecurity firm Socket said. The campaign involved more than 350 GitHub accounts, many of which had lain dormant for months before bei
 
-> **来源**: [Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool](https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/)  #Infosecurity Magazine
+> **来源**: [Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses](https://www.csoonline.com/article/4258449/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html)  #CSO Online
 
-### 📰 5. Why the HashiCorp breach is more dangerous than a source-code compromise
+### 📰 5. December Patch Tuesday report: Year closes with Microsoft having fixed almost 6,500 holes, an annual record
 
-Attackers have compromised two automated accounts belonging to HashiCorp and used them to steal credentials from the company’s software development and release infrastructure, potentially putting users of Terraform, Vault, and other products at risk. The attackers used the accounts to push malicious
+Microsoft patched nearly 6,500 CVEs this year, a 474% increase over 2025’s total of 1,130 CVEs and shattering the previous record of 1,261 set in 2020. The total includes 1,329 released today in the December Patch Tuesday roundup. The most serious is a critical Exchange Server spoofing vulnerability
 
-> **来源**: [Why the HashiCorp breach is more dangerous than a source-code compromise](https://www.csoonline.com/article/4257890/why-the-hashicorp-breach-is-more-dangerous-than-a-source-code-compromise.html)  #CSO Online
+> **来源**: [December Patch Tuesday report: Year closes with Microsoft having fixed almost 6,500 holes, an annual record](https://www.csoonline.com/article/4258156/december-patch-tuesday-report-year-closes-with-microsoft-having-fixed-almost-6500-holes-an-annual-record.html)  #CSO Online
 
-### ⚠️ 6. CVE-2026-145581 [HIGH 8.8]
+### 📰 6. The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded
 
-Dockhand before 1.0.43 contains a missing authorization vulnerability in the server.js WebSocket terminal handler that allows low-privilege users to bypass the containers:exec permission check. Attackers with any environment role can open a WebSocket upgrade to /api/containers/{id}/exec with user=ro
+Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.
 
-> **来源**: [CVE-2026-145581 [HIGH 8.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-145581)  CVSS 8.8 HIGH · #NVD · #漏洞
+> **来源**: [The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded](https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/)  #Wired Security
 
-### 📰 7. Iranian hacking group displays bomb threats on US jail inmates’ tablets
+### ⚠️ 7. CVE-2026-142118 [CRITICAL 9.8]
 
-An Iran-linked hacking group has displayed bomb threats on inmates' tablets in US jails, and handed over 130GB of allegedly stolen data, including private calls, text messages and body-camera footage. Read more in my article on the Hot for Security blog.
+ONLYOFFICE Workspace versions 12.8.0 and earlier use a shared default key to sign authentication tokens. An unauthenticated remote attacker who knows this key can forge authentication tokens and obtain administrator-level access to the Workspace portal.
 
-> **来源**: [Iranian hacking group displays bomb threats on US jail inmates’ tablets](https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hacking-group-bomb-threats-us-jail)  #Graham Cluley
+> **来源**: [CVE-2026-142118 [CRITICAL 9.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-142118)  CVSS 9.8 CRITICAL · #NVD · #漏洞
 
-### 📰 8. Meta debuts WhatsApp scam alerts, powered by machine learning
+### 📰 8. How Agentic AI Is Changing the Healthcare Cyberthreat Landscape
 
-The optional feature prioritizes user control, no content leaving a device and no automatic reporting, the company said. The post Meta debuts WhatsApp scam alerts, powered by machine learning appeared first on CyberScoop.
+Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42.
 
-> **来源**: [Meta debuts WhatsApp scam alerts, powered by machine learning](https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning/)  #CyberScoop
+> **来源**: [How Agentic AI Is Changing the Healthcare Cyberthreat Landscape](https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/)  #Unit 42
 
-### 📰 9. Announcing the 2027 CSO Hall of Fame honorees
+### 📰 9. Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools
 
-Now entering its ninth year, the CSO Hall of Fame spotlights outstanding leaders who have significantly contributed to the practice of information risk management and security. This award honors trailblazers (security leaders with 10+ years in a CSO, CISO or other C-level security position) whose ca
+Planted log entries could trick AI coding assistants into sending Kong credentials to attackers
 
-> **来源**: [Announcing the 2027 CSO Hall of Fame honorees](https://www.csoonline.com/article/568125/cso-hall-of-fame-honorees.html)  #CSO Online
+> **来源**: [Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools](https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/)  #Infosecurity Magazine
 
-### 📰 10. Australia Post Breach Hits Five Million Customers and Staff
+### 📰 10. 4 skills security pros need now that AI rewrote all the job descriptions
 
-Australia Post said details on about five million customers and 335,000 staff were accessed
+Achieving success in the cybersecurity field has never been easy, but AI is making it eve harder. Here’s how to kickstart your career, according to new research.
 
-> **来源**: [Australia Post Breach Hits Five Million Customers and Staff](https://www.infosecurity-magazine.com/news/australia-post-breach/)  #Infosecurity Magazine
+> **来源**: [4 skills security pros need now that AI rewrote all the job descriptions](https://www.zdnet.com/business/ai-cybersecurity-pro-skills-needed-isc2-study/)  #ZDNet Security
 
 ---
 
