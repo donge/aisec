@@ -1,69 +1,69 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2026-12-10
+# 🤖🔒 AI+安全日报 | 2026-12-11
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework
+### 📰 1. Cisco’s ‘medium severity’ email gateway flaws combine into a critical root access threat
 
-NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and security vendors report exploitation in the wild.Change logUpdat
+Defenders patching based on CVSS score may want to rethink their strategy and look beyond what any one weakness could enable on its own. A new email gateway flaw disclosed by Cisco is a strong indicator of this: CVE-2026-131530 is the result of a chain of weaknesses that, individually, are evaluated
 
-> **来源**: [CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework](https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework)  #Tenable Blog
+> **来源**: [Cisco’s ‘medium severity’ email gateway flaws combine into a critical root access threat](https://www.csoonline.com/article/4259511/ciscos-medium-severity-email-gateway-flaws-combine-into-a-critical-root-access-threat.html)  #CSO Online
 
-### 📰 2. Critical Microsoft ‘NemesIIS’ flaw exploited broadly hours after patch
+### 📰 2. CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band
 
-Attackers began exploiting a critical vulnerability in Microsoft’s IIS web server platform hours after Microsoft released patches for it Tuesday. Within a day, security experts have observed command execution through this flaw on almost 1,600 servers across more than 1,400 organizations. The vulnera
+CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain application access restrictions and, in the worst case, run code remotely.Key TakeawaysCVE-2026-105519 is a Critical-rated remote 
 
-> **来源**: [Critical Microsoft ‘NemesIIS’ flaw exploited broadly hours after patch](https://www.csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html)  #CSO Online
+> **来源**: [CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band](https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched)  #Tenable Blog
 
-### 📰 3. LawfulRAT turns your Mac into a hidden remote workstation
+### 📰 3. F5 warns of actively exploited bugs in its BIG-IP and AI security products
 
-Mac users need to watch out for a new remote access trojan that poses as a TradingView installer. The RAT can read credentials, steal sensitive files, and give attackers control of the victim’s desktop and browser sessions. The malware does all that without displaying anything on the user’s screen, 
+F5 administrators have two new security vulnerabilities to worry about, with the network and application security company warning that attackers are already exploiting both in the wild. The vulnerabilities affect F5’s BIG-IP Access Policy Manager (APM) and its AI Guardrails and AI Red Team products.
 
-> **来源**: [LawfulRAT turns your Mac into a hidden remote workstation](https://www.csoonline.com/article/4258467/lawfulrat-turns-your-mac-into-a-hidden-remote-workstation.html)  #CSO Online
+> **来源**: [F5 warns of actively exploited bugs in its BIG-IP and AI security products](https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html)  #CSO Online
 
-### 📰 4. Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses
+### 📰 4. GitHub single git push RCE flaw offers lessons for software development
 
-Attackers manipulated GitHub’s popularity metrics to lure users into downloading credential-stealing malware in a campaign involving more than 3,500 repositories, cybersecurity firm Socket said. The campaign involved more than 350 GitHub accounts, many of which had lain dormant for months before bei
+A remote code execution flaw on GitHub announced earlier this year made it possible to execute code on GitHub’s backend with a crafted git push. During a Black Hat Europe talk this week Wiz researcher Sagi Tzadik detailed the novel journey Wiz took to discover the flaw, explaining how the critical c
 
-> **来源**: [Over 3,500 malicious GitHub repos expose blind spots in supply chain defenses](https://www.csoonline.com/article/4258449/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses.html)  #CSO Online
+> **来源**: [GitHub single git push RCE flaw offers lessons for software development](https://www.csoonline.com/article/4259395/github-single-git-push-rce-flaw-offers-lessons-for-software-development.html)  #CSO Online
 
-### 📰 5. December Patch Tuesday report: Year closes with Microsoft having fixed almost 6,500 holes, an annual record
+### 📰 5. Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack
 
-Microsoft patched nearly 6,500 CVEs this year, a 474% increase over 2025’s total of 1,130 CVEs and shattering the previous record of 1,261 set in 2020. The total includes 1,329 released today in the December Patch Tuesday roundup. The most serious is a critical Exchange Server spoofing vulnerability
+Fortinet is warning customers that a critical flaw in its FortiManager and FortiAnalyzer is being exploited by unauthenticated attackers, allowing them to execute code or commands via a crafted HTTP or HTTPS request. Tracked as CVE-2026-147577, the improper authentication vulnerability is rated 9.6 
 
-> **来源**: [December Patch Tuesday report: Year closes with Microsoft having fixed almost 6,500 holes, an annual record](https://www.csoonline.com/article/4258156/december-patch-tuesday-report-year-closes-with-microsoft-having-fixed-almost-6500-holes-an-annual-record.html)  #CSO Online
+> **来源**: [Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack](https://www.csoonline.com/article/4259383/critical-flaw-in-fortinet-fortimanager-and-fortianalyzer-under-attack.html)  #CSO Online
 
-### 📰 6. The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded
+### 📰 6. At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI
 
-Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.
+Three states, Maryland, Missouri and New Jersey, confirmed their unemployment system outages were due to cybersecurity incidents. The post At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI appeared first on CyberScoop.
 
-> **来源**: [The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded](https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/)  #Wired Security
+> **来源**: [At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI](https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/)  #CyberScoop
 
-### ⚠️ 7. CVE-2026-142118 [CRITICAL 9.8]
+### 📰 7. ChatGPT users can book doctor appointments through the app now – how it works
 
-ONLYOFFICE Workspace versions 12.8.0 and earlier use a shared default key to sign authentication tokens. An unauthenticated remote attacker who knows this key can forge authentication tokens and obtain administrator-level access to the Workspace portal.
+Despite professional advice, people still use AI to inform healthcare decisions, so companies are meeting them where they are.
 
-> **来源**: [CVE-2026-142118 [CRITICAL 9.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-142118)  CVSS 9.8 CRITICAL · #NVD · #漏洞
+> **来源**: [ChatGPT users can book doctor appointments through the app now – how it works](https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/)  #ZDNet Security
 
-### 📰 8. How Agentic AI Is Changing the Healthcare Cyberthreat Landscape
+### 📰 8. Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony
 
-Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42.
+Rep. Jamie Raskin, D-Md., also said a second breach compromised the information of more than 100,000 people. The post Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony appeared first on CyberScoop.
 
-> **来源**: [How Agentic AI Is Changing the Healthcare Cyberthreat Landscape](https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/)  #Unit 42
+> **来源**: [Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony](https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/)  #CyberScoop
 
-### 📰 9. Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools
+### 📰 9. Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware
 
-Planted log entries could trick AI coding assistants into sending Kong credentials to attackers
+PureHVNC RAT reached victims through Nvalt, a Python tool spread by fake complaint emails
 
-> **来源**: [Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools](https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/)  #Infosecurity Magazine
+> **来源**: [Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware](https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/)  #Infosecurity Magazine
 
-### 📰 10. 4 skills security pros need now that AI rewrote all the job descriptions
+### 📰 10. Ransomware Attacks Up 60%, Despite Sharp Drop in Payments
 
-Achieving success in the cybersecurity field has never been easy, but AI is making it eve harder. Here’s how to kickstart your career, according to new research.
+According to Orange Cyberdefense’s annual threat report, cyber extortion victims have jumped 60% while ransomware payment rates are falling
 
-> **来源**: [4 skills security pros need now that AI rewrote all the job descriptions](https://www.zdnet.com/business/ai-cybersecurity-pro-skills-needed-isc2-study/)  #ZDNet Security
+> **来源**: [Ransomware Attacks Up 60%, Despite Sharp Drop in Payments](https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/)  #Infosecurity Magazine
 
 ---
 
