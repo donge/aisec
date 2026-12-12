@@ -1,69 +1,69 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2026-12-11
+# 🤖🔒 AI+安全日报 | 2026-12-12
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. Cisco’s ‘medium severity’ email gateway flaws combine into a critical root access threat
+### 📰 1. Microsoft rushes out-of-band fix for another IIS flaw, just days after NemesIIS
 
-Defenders patching based on CVSS score may want to rethink their strategy and look beyond what any one weakness could enable on its own. A new email gateway flaw disclosed by Cisco is a strong indicator of this: CVE-2026-131530 is the result of a chain of weaknesses that, individually, are evaluated
+Microsoft has released an out-of-band security update to address a remotely exploitable vulnerability in Internet Information Services (IIS), warning that attackers are already exploiting the flaw to execute code on vulnerable servers. “Because this vulnerability has been publicly disclosed and is b
 
-> **来源**: [Cisco’s ‘medium severity’ email gateway flaws combine into a critical root access threat](https://www.csoonline.com/article/4259511/ciscos-medium-severity-email-gateway-flaws-combine-into-a-critical-root-access-threat.html)  #CSO Online
+> **来源**: [Microsoft rushes out-of-band fix for another IIS flaw, just days after NemesIIS](https://www.csoonline.com/article/4259799/microsoft-rushes-out-of-bound-fix-for-another-iis-flaw-just-days-after-nemesiis.html)  #CSO Online
 
-### 📰 2. CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band
+### 📰 2. Palo Alto Networks fixes actively exploited flaw in PAN-OS firewalls
 
-CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain application access restrictions and, in the worst case, run code remotely.Key TakeawaysCVE-2026-105519 is a Critical-rated remote 
+Palo Alto Networks is warning customers of a high-severity flaw in its PAN-OS software that attackers have already exploited to cause denial-of-service conditions on its firewall services. Tracked as CVE-2026-0342, the vulnerability carries a CVSS score of 8.3 and stems from improper validation of c
 
-> **来源**: [CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band](https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched)  #Tenable Blog
+> **来源**: [Palo Alto Networks fixes actively exploited flaw in PAN-OS firewalls](https://www.csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html)  #CSO Online
 
-### 📰 3. F5 warns of actively exploited bugs in its BIG-IP and AI security products
+### 📰 3. How critical infrastructure organizations can withstand, contain, and recover from AI-based threats
 
-F5 administrators have two new security vulnerabilities to worry about, with the network and application security company warning that attackers are already exploiting both in the wild. The vulnerabilities affect F5’s BIG-IP Access Policy Manager (APM) and its AI Guardrails and AI Red Team products.
+CISA recently warned of the threat to critical infrastructure from attackers’ use of malicious agentic-AI frameworks at machine speed. A key to protect themselves, according to a new OTCC report, is to move beyond prevention and rely on a proactive exposure management strategy to operationalize guid
 
-> **来源**: [F5 warns of actively exploited bugs in its BIG-IP and AI security products](https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html)  #CSO Online
+> **来源**: [How critical infrastructure organizations can withstand, contain, and recover from AI-based threats](https://www.tenable.com/blog/securing-critical-infrastructure-agentic-ai-otcc-nist-cisa)  #Tenable Blog
 
-### 📰 4. GitHub single git push RCE flaw offers lessons for software development
+### 📰 4. Trump memo directs agencies to improve security with AI ‘wherever possible’
 
-A remote code execution flaw on GitHub announced earlier this year made it possible to execute code on GitHub’s backend with a crafted git push. During a Black Hat Europe talk this week Wiz researcher Sagi Tzadik detailed the novel journey Wiz took to discover the flaw, explaining how the critical c
+The directive comes as AI-fueled cybersecurity threats stoke fears in the public and private sectors. The post Trump memo directs agencies to improve security with AI ‘wherever possible’ appeared first on CyberScoop.
 
-> **来源**: [GitHub single git push RCE flaw offers lessons for software development](https://www.csoonline.com/article/4259395/github-single-git-push-rce-flaw-offers-lessons-for-software-development.html)  #CSO Online
+> **来源**: [Trump memo directs agencies to improve security with AI ‘wherever possible’](https://fedscoop.com/trump-memo-agency-ai-security-threats-si/)  #CyberScoop
 
-### 📰 5. Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack
+### 📰 5. The cyber disclosure dilemma: Enterprises want researchers, but laws may deter them
 
-Fortinet is warning customers that a critical flaw in its FortiManager and FortiAnalyzer is being exploited by unauthenticated attackers, allowing them to execute code or commands via a crafted HTTP or HTTPS request. Tracked as CVE-2026-147577, the improper authentication vulnerability is rated 9.6 
+A growing mismatch between vulnerability disclosure programs and cybercrime laws is creating new risks for enterprises, security researchers and regulators worldwide. The issue came into focus in August after a disagreement between India’s Computer Emergency Response Team (CERT-In) and a 19-year-old
 
-> **来源**: [Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack](https://www.csoonline.com/article/4259383/critical-flaw-in-fortinet-fortimanager-and-fortianalyzer-under-attack.html)  #CSO Online
+> **来源**: [The cyber disclosure dilemma: Enterprises want researchers, but laws may deter them](https://www.csoonline.com/article/4259764/the-cyber-disclosure-dilemma-enterprises-want-researchers-but-laws-may-deter-them.html)  #CSO Online
 
-### 📰 6. At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI
+### 📰 6. AI coding agents undo post-quantum protections while trying to improve security
 
-Three states, Maryland, Missouri and New Jersey, confirmed their unemployment system outages were due to cybersecurity incidents. The post At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI appeared first on CyberScoop.
+AI coding agents are introducing quantum-vulnerable cryptography into new applications and, in some cases, removing post-quantum protections already enabled by default, according to research by OX Security, raising questions about cryptographic choices in AI-assisted software development. The applic
 
-> **来源**: [At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI](https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/)  #CyberScoop
+> **来源**: [AI coding agents undo post-quantum protections while trying to improve security](https://www.csoonline.com/article/4259112/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security.html)  #CSO Online
 
-### 📰 7. ChatGPT users can book doctor appointments through the app now – how it works
+### 📰 7. AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds
 
-Despite professional advice, people still use AI to inform healthcare decisions, so companies are meeting them where they are.
+ISC2 has found that 25% of organizations have experienced cybersecurity layoffs in the past year, with AI viewed as a major contributing factor
 
-> **来源**: [ChatGPT users can book doctor appointments through the app now – how it works](https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/)  #ZDNet Security
+> **来源**: [AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds](https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/)  #Infosecurity Magazine
 
-### 📰 8. Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony
+### 📰 8. Smashing Security podcast #496: Did a router maker just burgle its own customers?
 
-Rep. Jamie Raskin, D-Md., also said a second breach compromised the information of more than 100,000 people. The post Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony appeared first on CyberScoop.
+Your house is burgled, so you call a locksmith. They fix the lock, and everything seems fine. Two weeks later, your video doorbell shows someone letting themselves in again. It's the locksmith, and they've only just got round to mentioning it. That's basically what a router maker did to its own cust
 
-> **来源**: [Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony](https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/)  #CyberScoop
+> **来源**: [Smashing Security podcast #496: Did a router maker just burgle its own customers?](https://grahamcluley.com/smashing-security-podcast-496/)  #Graham Cluley
 
-### 📰 9. Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware
+### 📰 9. Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days
 
-PureHVNC RAT reached victims through Nvalt, a Python tool spread by fake complaint emails
+Microsoft fixed 1541 vulnerabilities in its final Patch Tuesday of 2026, including four zero-days, taking the year's total security fixes beyond 6600
 
-> **来源**: [Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware](https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/)  #Infosecurity Magazine
+> **来源**: [Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days](https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/)  #Infosecurity Magazine
 
-### 📰 10. Ransomware Attacks Up 60%, Despite Sharp Drop in Payments
+### 📰 10. Canada Detects Suspected AI-Enabled Intrusions in Government Networks
 
-According to Orange Cyberdefense’s annual threat report, cyber extortion victims have jumped 60% while ransomware payment rates are falling
+Canada detects weeks of suspected AI-enabled intrusions, confirms export controls system breach
 
-> **来源**: [Ransomware Attacks Up 60%, Despite Sharp Drop in Payments](https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/)  #Infosecurity Magazine
+> **来源**: [Canada Detects Suspected AI-Enabled Intrusions in Government Networks](https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/)  #Infosecurity Magazine
 
 ---
 
