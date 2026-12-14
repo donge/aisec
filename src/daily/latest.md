@@ -1,63 +1,63 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2026-12-13
+# 🤖🔒 AI+安全日报 | 2026-12-14
 
 > 今日共收录 **9** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. Attackers turn OpenCode AI agent into data thief in ClickFix campaign
+### ⚠️ 1. CVE-2026-107766 [HIGH 7.2]
 
-Attackers are installing a legitimate open-source AI coding agent on compromised Windows machines and steering it with remotely hosted prompts to harvest data, Microsoft said in a threat analysis published on Tuesday. The campaign targets cryptocurrency users. It pairs a malicious browser extension 
+The WP fail2ban – Advanced Security plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'purchased_plan' parameter in all versions up to, and including, 5.4.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inj
 
-> **来源**: [Attackers turn OpenCode AI agent into data thief in ClickFix campaign](https://www.csoonline.com/article/4258510/attackers-turn-opencode-ai-agent-into-data-thief-in-clickfix-campaign.html)  #CSO Online
+> **来源**: [CVE-2026-107766 [HIGH 7.2]](https://nvd.nist.gov/vuln/detail/CVE-2026-107766)  CVSS 7.2 HIGH · #NVD · #漏洞
 
-### 📰 2. Palo Alto Networks again bets on ‘platformization’ — this time to tame AI risks
+### ⚠️ 2. CVE-2026-136997 [HIGH 7.2]
 
-If you’re the CEO of a big cybersecurity company, these are exciting times. Encouraged by high stock prices, a handful of big players are suddenly using M&A to get bigger, and quickly. As the deals grow in number, what began as a feature arms race is starting to resemble a once-in-a-generation techn
+The WP Photo Album Plus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wppa-shortcode' parameter in all versions up to, and including, 9.3.08.001 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arb
 
-> **来源**: [Palo Alto Networks again bets on ‘platformization’ — this time to tame AI risks](https://www.csoonline.com/article/4258227/palo-alto-networks-again-bets-on-platformization-this-time-to-tame-ai-risks.html)  #CSO Online
+> **来源**: [CVE-2026-136997 [HIGH 7.2]](https://nvd.nist.gov/vuln/detail/CVE-2026-136997)  CVSS 7.2 HIGH · #NVD · #漏洞
 
-### 📰 3. RuneScape Developer Jagex Urges Password Changes After Breach
+### ⚠️ 3. CVE-2026-128110 [HIGH 7.2]
 
-Jagex said emails, hashed passwords and authenticator token data may have been accessed
+The Hide My WP Ghost – Security & Firewall plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 7.0.19 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to in
 
-> **来源**: [RuneScape Developer Jagex Urges Password Changes After Breach](https://www.infosecurity-magazine.com/news/jagex-runescape-breach/)  #Infosecurity Magazine
+> **来源**: [CVE-2026-128110 [HIGH 7.2]](https://nvd.nist.gov/vuln/detail/CVE-2026-128110)  CVSS 7.2 HIGH · #NVD · #漏洞
 
-### 📰 4. AI-Linked Attack on College Board Disrupts Financial Aid Applications
+### 📰 4. Emperador ransomware: What you need to know
 
-College Board warned that unauthorized access was gained to systems used by high school students to create accounts and apply for financial aid
+Emperador ransomware has claimed 60+ victims, including a reported $80M Nestlé demand. Learn how its SystemKiller tool works and how to defend your business in my article on the Fortra blog.
 
-> **来源**: [AI-Linked Attack on College Board Disrupts Financial Aid Applications](https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/)  #Infosecurity Magazine
+> **来源**: [Emperador ransomware: What you need to know](https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know)  #Graham Cluley
 
-### 📰 5. New Balance Japan Discloses Cyber Incident Affecting Online Store Customers
+### 📰 5. Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference
 
-New Balance Japan reveals supply chain breach affecting 3.7 million records
+Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42.
 
-> **来源**: [New Balance Japan Discloses Cyber Incident Affecting Online Store Customers](https://www.infosecurity-magazine.com/news/new-balance-japan-breach/)  #Infosecurity Magazine
+> **来源**: [Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference](https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/)  #Unit 42
 
-### 📰 6. Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model
+### 📰 6. NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse
 
-Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a
+Critical vulnerability in .NET Framework dubbed “NemesIIS” is being exploited in the wild
 
-> **来源**: [Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/)  #Krebs on Security
+> **来源**: [NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse](https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/)  #Infosecurity Magazine
 
-### 📰 7. Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw
+### 📰 7. Cobalt Strike Returns Online After AI-Driven Cyber Incident
 
-Microsoft customers have been urged to apply an emergency security update for a new ISS flaw, just days after disclosing NemesIIS
+Fortra took the Cobalt Strike download server offline for several days following an AI-driven cyber incident
 
-> **来源**: [Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw](https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/)  #Infosecurity Magazine
+> **来源**: [Cobalt Strike Returns Online After AI-Driven Cyber Incident](https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/)  #Infosecurity Magazine
 
-### 📰 8. Advocates press Congress to include Stop CSAM Act in defense bill
+### 📰 8. OpenAI and Anthropic Find Weaknesses in Internet Cryptography
 
-The bill would allow lawsuits against other social media sites when users post or share child sexual assault material. Digital rights groups say it will weaken encryption. The post Advocates press Congress to include Stop CSAM Act in defense bill appeared first on CyberScoop.
+OpenAI and Anthropic said they found flaws in widely used encryption as browsers move off P-256
 
-> **来源**: [Advocates press Congress to include Stop CSAM Act in defense bill](https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/)  #CyberScoop
+> **来源**: [OpenAI and Anthropic Find Weaknesses in Internet Cryptography](https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/)  #Infosecurity Magazine
 
-### 📰 9. Lawmakers Probe Data Security at ID Verification Firms
+### 📰 9. Reddit Withdraws Appeal Over £14.5m Data Privacy Fine
 
-Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile
+Reddit has withdrawn its appeal against a £14.5m ICO fine after regulators found the platform failed to lawfully process children’s personal data and verify users' age
 
-> **来源**: [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)  #Krebs on Security
+> **来源**: [Reddit Withdraws Appeal Over £14.5m Data Privacy Fine](https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/)  #Infosecurity Magazine
 
 ---
 
