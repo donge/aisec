@@ -1,68 +1,68 @@
-# 🤖🔒 AI+安全日报 | 2026-12-16
+# 🤖🔒 AI+安全日报 | 2026-12-17
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### ⚠️ 1. CVE-2026-148796 [HIGH 8.8] 🔬
+### 📰 1. OpenAI demonstrates AI technique that adapts exploits during execution
 
-Cross-Site Request Forgery (CSRF) vulnerability in miniOrange Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents miniorange-secure-mcp-server allows Cross Site Request Forgery.This issue affects Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents: from n/a before 1.5.13.
+OpenAI has described an exploitation technique in which an attacking AI model examines a target system while an exploit is running and changes its approach based on information returned from the target. The company calls the method dynamic weird machine programming. “Some vulnerabilities that securi
 
-> **来源**: [CVE-2026-148796 [HIGH 8.8] 🔬](https://nvd.nist.gov/vuln/detail/CVE-2026-148796)  CVSS 8.8 HIGH · #NVD · #漏洞
+> **来源**: [OpenAI demonstrates AI technique that adapts exploits during execution](https://www.csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html)  #CSO Online
 
-### 📰 2. Hackers turn NemesIIS exploit into ransomware attack in 57 seconds
+### ⚠️ 2. CVE-2026-150770 [HIGH 7.3]
 
-Organizations have traditionally had some breathing room between detecting an intrusion and threat actors turning it into a full-blown attack. But that window just shrank to under a minute, as a newly documented NemesIIS attack saw hackers go from initial exploitation to ransomware execution in just
+A security flaw has been discovered in EKKOLearnAI ekko-studio up to 0.8.41. The affected element is the function bootstrapDefaultSuperAdmin of the file packages/server/src/modules/studio/repositories/users-store.ts of the component Studio Authentication. The manipulation results in hard-coded crede
 
-> **来源**: [Hackers turn NemesIIS exploit into ransomware attack in 57 seconds](https://www.csoonline.com/article/4261231/hackers-turn-nemesiis-exploit-into-ransomware-attack-in-57-seconds.html)  #CSO Online
+> **来源**: [CVE-2026-150770 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-150770)  CVSS 7.3 HIGH · #NVD · #漏洞
 
-### 📰 3. AI Attack Tools are Making Margin Calls on Tech Debt
+### ⚠️ 3. CVE-2026-150769 [HIGH 7.3]
 
-The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercr
+A vulnerability was identified in samanhappy MCPHub up to 1.3.1. Impacted is the function resolveBetterAuthUser of the file src/services/betterAuthSession.ts of the component Better Auth SSO Session Resolution. The manipulation leads to improper authentication. The attack can be initiated remotely. 
 
-> **来源**: [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)  #Krebs on Security
+> **来源**: [CVE-2026-150769 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-150769)  CVSS 7.3 HIGH · #NVD · #漏洞
 
-### 📰 4. Microsoft 365 flaw let phishers impersonate over 100 brands with authenticated emails
+### ⚠️ 4. CVE-2026-150768 [HIGH 7.3]
 
-A flaw in Microsoft 365 allowed attackers to impersonate more than 100 companies in phishing emails that passed authentication checks, even when the companies had properly configured their defenses against domain spoofing, according to the cybersecurity firm Guardio. The campaign, which Guardio name
+A vulnerability was determined in Aklivity Zilla 2.6.0/2.7.1/2.8.4. This issue affects the function enterQualified_name of the file incubator/binding-pgsql/src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/listener/SqlCreateZtableTopicListener.java of the component binding-risingwave. Exe
 
-> **来源**: [Microsoft 365 flaw let phishers impersonate over 100 brands with authenticated emails](https://www.csoonline.com/article/4260932/microsoft-365-flaw-let-phishers-impersonate-over-100-brands-with-authenticated-emails.html)  #CSO Online
+> **来源**: [CVE-2026-150768 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-150768)  CVSS 7.3 HIGH · #NVD · #漏洞
 
-### 📰 5. Why blaming AI as ‘rogue’ is the wrong fix for AI security failures
+### 📰 5. Oracle patches a 9.8 severity authentication hole in Oracle Database Server
 
-The headlines around agentic AI incidents have been dramatic. Autonomous agents breaking out of test environments, coordinating attacks and exploiting systems that were never meant to be touched. A phrase like “going rogue” brings a certain vividness to the description. But “rogue AI” is the wrong d
+Oracle on Tuesday patched a 9.8 severity authentication hole that would allow an attacker to perform remote code execution (RCE) without using any credentials, which has apparently existed within the default configuration of Oracle Database since 2002. Oracle said the flaw, dubbed Oracle24Shell, was
 
-> **来源**: [Why blaming AI as ‘rogue’ is the wrong fix for AI security failures](https://www.csoonline.com/article/4259891/why-blaming-ai-as-rogue-is-the-wrong-fix-for-ai-security-failures.html)  #CSO Online
+> **来源**: [Oracle patches a 9.8 severity authentication hole in Oracle Database Server](https://www.csoonline.com/article/4262029/oracle-patches-a-9-8-severity-authentication-hole-in-oracle-database-server.html)  #CSO Online
 
-### 📰 6. Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds
+### ⚠️ 6. CVE-2026-150772 [HIGH 7.3]
 
-Eighteen seconds is all it can take for a new phishing kit to turn a Microsoft 365 login into an attacker-controlled account, and one that can survive a password reset to boot. The new adversary-in-the-middle (AitM) phishing kit, dubbed “Hostile Harbor” by security company Huntress, lures victims wi
+A security vulnerability has been detected in whiteguo233 OpenBiliClaw up to 0.3.228. This affects the function update_config of the file src/openbiliclaw/api/app.py of the component API. Such manipulation leads to missing authentication. The attack may be launched remotely. The exploit has been dis
 
-> **来源**: [Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds](https://www.csoonline.com/article/4261451/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds.html)  #CSO Online
+> **来源**: [CVE-2026-150772 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-150772)  CVSS 7.3 HIGH · #NVD · #漏洞
 
-### 📰 7. Report: 95% of businesses use AI, but only 10% have the security to back it up
+### 📰 7. Bex attackers abuse GitHub Actions logs to steal cloud secrets
 
-AI-enabled cyberattacks are on the rise, and companies aren’t keeping up, says a new report from Accenture.
+An attacker who gained the ability to push code to the Bex project’s GitHub repository used the access to steal production credentials, including cloud infrastructure tokens and Kubernetes secrets, by modifying scripts executed by the project’s GitHub Actions workflows and abusing its publicly acces
 
-> **来源**: [Report: 95% of businesses use AI, but only 10% have the security to back it up](https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/)  #ZDNet Security
+> **来源**: [Bex attackers abuse GitHub Actions logs to steal cloud secrets](https://www.csoonline.com/article/4261730/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets.html)  #CSO Online
 
-### 📰 8. Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying
+### 📰 8. Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet
 
-Bitdefender found the Rust malware in UK and Italian intrusions, built to resist analysis
+AI training crawlers are rivaling search crawlers now, and Claude has overtaken ChatGPT in AI agent requests.
 
-> **来源**: [Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying](https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/)  #Infosecurity Magazine
+> **来源**: [Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet](https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/)  #ZDNet Security
 
-### 📰 9. Financial regulators confident on bank security, mostly mum on technical details
+### 📰 9. Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked
 
-The post Financial regulators confident on bank security, mostly mum on technical details appeared first on CyberScoop.
+Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack
 
-> **来源**: [Financial regulators confident on bank security, mostly mum on technical details](https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/)  #CyberScoop
+> **来源**: [Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked](https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/)  #Infosecurity Magazine
 
-### 📰 10. NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers
+### 📰 10. An acquisition is an attack surface you paid for
 
-ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute
+Every merger is a cybersecurity event. Why M&A due diligence needs to look at target networks the way an attacker does. The post An acquisition is an attack surface you paid for appeared first on CyberScoop.
 
-> **来源**: [NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers](https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/)  #Infosecurity Magazine
+> **来源**: [An acquisition is an attack surface you paid for](https://cyberscoop.com/mergers-acquisitions-cybersecurity-due-diligence-inherited-risk-opinion/)  #CyberScoop
 
 ---
 
