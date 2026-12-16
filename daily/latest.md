@@ -1,68 +1,68 @@
-# 🤖🔒 AI+安全日报 | 2026-12-15
+# 🤖🔒 AI+安全日报 | 2026-12-16
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials
+### ⚠️ 1. CVE-2026-148796 [HIGH 8.8] 🔬
 
-Hackers are exploiting a critical vulnerability in the Vite frontend development tool to deploy a backdoor that steals credentials for AI-powered coding tools, including Anthropic’s Claude Code, OpenAI Codex, and Google’s Antigravity. The activity, uncovered by threat intelligence firm Lupovis, invo
+Cross-Site Request Forgery (CSRF) vulnerability in miniOrange Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents miniorange-secure-mcp-server allows Cross Site Request Forgery.This issue affects Secure MCP Server for Claude, ChatGPT, Gemini and other AI Agents: from n/a before 1.5.13.
 
-> **来源**: [Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials](https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html)  #CSO Online
+> **来源**: [CVE-2026-148796 [HIGH 8.8] 🔬](https://nvd.nist.gov/vuln/detail/CVE-2026-148796)  CVSS 8.8 HIGH · #NVD · #漏洞
 
-### 📰 2. HP’s plan to defend PCs against rogue AI agents
+### 📰 2. Hackers turn NemesIIS exploit into ransomware attack in 57 seconds
 
-As AI agents gain autonomy and access to corporate data, HP is developing hardware-backed security technologies to help enterprise IT leaders manage risk without stifling AI adoption. HP recently held a pair of events at which the company showcased emerging technologies and outlined its security str
+Organizations have traditionally had some breathing room between detecting an intrusion and threat actors turning it into a full-blown attack. But that window just shrank to under a minute, as a newly documented NemesIIS attack saw hackers go from initial exploitation to ransomware execution in just
 
-> **来源**: [HP’s plan to defend PCs against rogue AI agents](https://www.csoonline.com/article/4260482/hps-plan-to-defend-pcs-against-rogue-ai-agents.html)  #CSO Online
+> **来源**: [Hackers turn NemesIIS exploit into ransomware attack in 57 seconds](https://www.csoonline.com/article/4261231/hackers-turn-nemesiis-exploit-into-ransomware-attack-in-57-seconds.html)  #CSO Online
 
-### 📰 3. GitLab backs off from hidden messages to AI agents after online pushback
+### 📰 3. AI Attack Tools are Making Margin Calls on Tech Debt
 
-GitLab on Monday changed its strategy after an attempt to more effectively communicate with autonomous agents backfired, with users complaining that the hidden instructions looked an awful lot like a prompt injection attack. For months, GitLab has included text on every work item page, hidden from a
+The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercr
 
-> **来源**: [GitLab backs off from hidden messages to AI agents after online pushback](https://www.csoonline.com/article/4260722/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback-2.html)  #CSO Online
+> **来源**: [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)  #Krebs on Security
 
-### 📰 4. 81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know
+### 📰 4. Microsoft 365 flaw let phishers impersonate over 100 brands with authenticated emails
 
-Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.
+A flaw in Microsoft 365 allowed attackers to impersonate more than 100 companies in phishing emails that passed authentication checks, even when the companies had properly configured their defenses against domain spoofing, according to the cybersecurity firm Guardio. The campaign, which Guardio name
 
-> **来源**: [81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know](https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/)  #ZDNet Security
+> **来源**: [Microsoft 365 flaw let phishers impersonate over 100 brands with authenticated emails](https://www.csoonline.com/article/4260932/microsoft-365-flaw-let-phishers-impersonate-over-100-brands-with-authenticated-emails.html)  #CSO Online
 
-### 📰 5. New China-linked spyware can outlast reboots, resets, and firmware updates
+### 📰 5. Why blaming AI as ‘rogue’ is the wrong fix for AI security failures
 
-Google is warning of a suspected China-linked cyber espionage group that has developed malware capable of operating entirely in Windows memory, surviving routine firmware upgrades on network appliances, and stealing information from compromised organizations in stealth. Dubbed Plume Castle, the thre
+The headlines around agentic AI incidents have been dramatic. Autonomous agents breaking out of test environments, coordinating attacks and exploiting systems that were never meant to be touched. A phrase like “going rogue” brings a certain vividness to the description. But “rogue AI” is the wrong d
 
-> **来源**: [New China-linked spyware can outlast reboots, resets, and firmware updates](https://www.csoonline.com/article/4260369/new-china-linked-spyware-can-outlast-reboots-resets-and-firmware-updates.html)  #CSO Online
+> **来源**: [Why blaming AI as ‘rogue’ is the wrong fix for AI security failures](https://www.csoonline.com/article/4259891/why-blaming-ai-as-rogue-is-the-wrong-fix-for-ai-security-failures.html)  #CSO Online
 
-### 📰 6. Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities
+### 📰 6. Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds
 
-Fastly reported that 13 of the 20 most widely probed flaws in Q3 2026 were disclosed before 2024, with exploits like Log4Shell remaining common targets
+Eighteen seconds is all it can take for a new phishing kit to turn a Microsoft 365 login into an attacker-controlled account, and one that can survive a password reset to boot. The new adversary-in-the-middle (AitM) phishing kit, dubbed “Hostile Harbor” by security company Huntress, lures victims wi
 
-> **来源**: [Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities](https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/)  #Infosecurity Magazine
+> **来源**: [Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds](https://www.csoonline.com/article/4261451/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds.html)  #CSO Online
 
-### 📰 7. AI hacking agents can be derailed by a game of Tetris, researchers find
+### 📰 7. Report: 95% of businesses use AI, but only 10% have the security to back it up
 
-If you've been feeling anxious lately about the rise of AI-powered cyber attacks, there might be a sliver of good news. That's because leaving a game of Tetris lying around might be enough to derail an AI agent from hacking your company. Read more in my article on the Hot for Security blog.
+AI-enabled cyberattacks are on the rise, and companies aren’t keeping up, says a new report from Accenture.
 
-> **来源**: [AI hacking agents can be derailed by a game of Tetris, researchers find](https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris)  #Graham Cluley
+> **来源**: [Report: 95% of businesses use AI, but only 10% have the security to back it up](https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/)  #ZDNet Security
 
-### ⚠️ 8. CVE-2026-150421 [CRITICAL 10]
+### 📰 8. Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying
 
-A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and could
+Bitdefender found the Rust malware in UK and Italian intrusions, built to resist analysis
 
-> **来源**: [CVE-2026-150421 [CRITICAL 10]](https://nvd.nist.gov/vuln/detail/CVE-2026-150421)  CVSS 10 CRITICAL · #NVD · #漏洞
+> **来源**: [Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying](https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/)  #Infosecurity Magazine
 
-### ⚠️ 9. CVE-2026-150420 [HIGH 7.5]
+### 📰 9. Financial regulators confident on bank security, mostly mum on technical details
 
-A vulnerability has been found in Wavlink WL-WN570HA1B, WL-WN570HA2 and WL-WN575A3-B M_V260622/A3_V260724. This affects an unknown function of the file /cgi-bin/upload_settings.cgi of the component Upload Settings. The manipulation of the argument token leads to stack-based buffer overflow. Remote e
+The post Financial regulators confident on bank security, mostly mum on technical details appeared first on CyberScoop.
 
-> **来源**: [CVE-2026-150420 [HIGH 7.5]](https://nvd.nist.gov/vuln/detail/CVE-2026-150420)  CVSS 7.5 HIGH · #NVD · #漏洞
+> **来源**: [Financial regulators confident on bank security, mostly mum on technical details](https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/)  #CyberScoop
 
-### 📰 10. Researchers baited AI agents with retro video games. It worked.
+### 📰 10. NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers
 
-Tracebit planted six games in a mock AWS environment to distract AI agents during simulated cyberattacks. The gambit slowed them down, though some found ways to cheat. The post Researchers baited AI agents with retro video games. It worked. appeared first on CyberScoop.
+ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute
 
-> **来源**: [Researchers baited AI agents with retro video games. It worked.](https://cyberscoop.com/tracebit-research-retro-video-games-distract-ai-hacking-agents/)  #CyberScoop
+> **来源**: [NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers](https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/)  #Infosecurity Magazine
 
 ---
 
