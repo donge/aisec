@@ -1,68 +1,68 @@
-# 🤖🔒 AI+安全日报 | 2026-12-18
+# 🤖🔒 AI+安全日报 | 2026-12-19
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. Google launches Gemini Titanium, putting enterprise patching under more pressure
+### 📰 1. Cisco patched a major VPN security hole in September, but didn’t tell customers until mid-December
 
-Google on Wednesday launched Gemini Titanium, a frontier AI model for cybersecurity that the company said helped researchers uncover more than 100 zero-day vulnerabilities within 48 hours. Five security researchers and research groups tested the model ahead of its release, Google said in a blog post
+Cisco on Wednesday issued an advisory about an ultra-severe authentication hole, with a CVSS score of 10.0, that allowed unauthenticated access via its VPN. Cisco also said that the bug was being actively exploited as of an unspecified date in November. The good news is that Cisco had already create
 
-> **来源**: [Google launches Gemini Titanium, putting enterprise patching under more pressure](https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html)  #CSO Online
+> **来源**: [Cisco patched a major VPN security hole in September, but didn’t tell customers until mid-December](https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html)  #CSO Online
 
-### 📰 2. FortiWeb bug that makes anyone a firewall admin is under attack
+### 📰 2. Attackers will know more about your software’s flaws than you do in 2027
 
-Unpatched Fortinet FortiWeb web application firewalls (WAFs) are under active attack, a week after the vendor supplied fixes for a critical path traversal flaw. Attackers have used the bug to create rogue admin accounts, steal sensitive configuration files and, in at least one observed attack, gain 
+AI has made it cheap and easy to find the flaws buried in an organization’s software. And after twenty years of layering code changes, open-source dependencies and new tools on top, many businesses understand very little about where these flaws actually lie. In 2027, that blind spot will become atta
 
-> **来源**: [FortiWeb bug that makes anyone a firewall admin is under attack](https://www.csoonline.com/article/4262564/fortiweb-bug-that-makes-anyone-a-firewall-admin-is-under-attack.html)  #CSO Online
+> **来源**: [Attackers will know more about your software’s flaws than you do in 2027](https://www.csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html)  #CSO Online
 
-### 📰 3. AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On
+### 📰 3. CVE-2026-131524: Frequently asked questions about the Cisco Secure Firewall ASA and FTD VPN web server RCE vulnerability
 
-AI is dramatically accelerating the discovery and exploitation of software vulnerabilities. But the time it takes to safely fix the software controlling the physical world hasn’t kept pace. From the doorbell cameras protecting our homes and the routers connecting our families to the infrastructure d
+CVE-2026-131524, a maximum severity heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD Software, could allow an unauthenticated attacker to execute code as root, and Cisco says it has been exploited in the wild.Key takeawaysCVE-2026-131524 is a CVSS 10.0 heap-based
 
-> **来源**: [AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On](https://www.csoonline.com/article/4262487/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on.html)  #CSO Online
+> **来源**: [CVE-2026-131524: Frequently asked questions about the Cisco Secure Firewall ASA and FTD VPN web server RCE vulnerability](https://www.tenable.com/blog/cve-2026-131524-frequently-asked-questions-about-the-cisco-secure-firewall-asa-and-ftd-vpn-web)  #Tenable Blog
 
-### 📰 4. The Future of OAuth Threats
+### ⚠️ 4. CVE-2026-136597 [HIGH 8.1]
 
-Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42.
+SuiteCRM before 7.15.3 and 8.0.0 before 8.10.3 contains a broken access control vulnerability in the SecurityGroups module where the MassAssign action handler (modules/SecurityGroups/MassAssign.php) fails to enforce server-side authorization checks, allowing any authenticated low-privileged user to 
 
-> **来源**: [The Future of OAuth Threats](https://unit42.paloaltonetworks.com/future-of-oauth-threats/)  #Unit 42
+> **来源**: [CVE-2026-136597 [HIGH 8.1]](https://nvd.nist.gov/vuln/detail/CVE-2026-136597)  CVSS 8.1 HIGH · #NVD · #漏洞
 
-### ⚠️ 5. CVE-2026-150227 [HIGH 8.8]
+### 📰 5. PHP patches 15 more flaws, but not every server is in the line of fire
 
-OpenClaw before 2026.10.1 contains an arbitrary code execution vulnerability in skill install flows, where the workspace .env blocklist applied by loadWorkspaceDotEnvFile() fails to filter Homebrew variables (HOMEBREW_API_DOMAIN, HOMEBREW_ARTIFACT_DOMAIN, HOMEBREW_BOTTLE_DOMAIN, HOMEBREW_BREW_GIT_RE
+The PHP development team has released security updates fixing 15 vulnerabilities across all supported versions of the popular scripting language, including five critical flaws that could expose web servers to remote code execution, command injection and SQL injection attacks. The fixes arrive just t
 
-> **来源**: [CVE-2026-150227 [HIGH 8.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-150227)  CVSS 8.8 HIGH · #NVD · #漏洞
+> **来源**: [PHP patches 15 more flaws, but not every server is in the line of fire](https://www.csoonline.com/article/4263185/php-patches-15-more-flaws-but-not-every-server-is-in-the-line-of-fire.html)  #CSO Online
 
-### 📰 6. Redis breach exposes customer backups and CI/CD secrets across GitHub repos
+### 📰 6. Employee Readiness for AI Cyber Threats Falls Short
 
-Redis has disclosed a breach of its development systems in which an attacker took backup data from 26 customer databases and ran secret-stealing workflows in its GitHub repositories. The intrusion began in a service the company uses to manage software test results. “To date, we have no confirmed tam
+A Fortinet survey highlighted growing security concerns among IT leaders around employees use of AI tools, and ability to identify AI-driven attacks
 
-> **来源**: [Redis breach exposes customer backups and CI/CD secrets across GitHub repos](https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html)  #CSO Online
+> **来源**: [Employee Readiness for AI Cyber Threats Falls Short](https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/)  #Infosecurity Magazine
 
-### 📰 7. Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations
+### ⚠️ 7. CVE-2026-143980 [CRITICAL 9.8]
 
-Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems
+MistServer before 3.13.1 contains a server-side request forgery vulnerability in the RTMP output handler that allows unauthenticated viewers to make the server issue HEAD and GET requests to attacker-chosen URLs by supplying the audio parameter in the play stream name, which is passed directly to HT
 
-> **来源**: [Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations](https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/)  #Infosecurity Magazine
+> **来源**: [CVE-2026-143980 [CRITICAL 9.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-143980)  CVSS 9.8 CRITICAL · #NVD · #漏洞
 
-### 📰 8. N0n Group Makes Up Quarter of Ransomware Attacks in November
+### 📰 8. Hostelworld admits breach after guests are hit by WhatsApp booking scam
 
-NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November
+Hostelworld has confirmed that hackers accessed guests' names, phone numbers and booking details. Scammers are now using that data to send convincing WhatsApp messages that ask travellers to pay for their bookings again. Read more in my article on the Hot for Security blog.
 
-> **来源**: [N0n Group Makes Up Quarter of Ransomware Attacks in November](https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/)  #Infosecurity Magazine
+> **来源**: [Hostelworld admits breach after guests are hit by WhatsApp booking scam](https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam)  #Graham Cluley
 
-### 📰 9. Oracle24Shell (CVE-2026-127507): Frequently asked questions about remote code execution vulnerability in Oracle Database
+### 📰 9. ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again
 
-Researchers at Xint demonstrated that a remote attacker could run operating system commands on a default installation of Oracle Database Free without signing in to the database. Oracle says supported releases of Oracle Database Server are affected and fixed the flaw in its December 2026 Critical Sec
+Now due in spring 2027, the smart speaker is expected to boast at least one business application.
 
-> **来源**: [Oracle24Shell (CVE-2026-127507): Frequently asked questions about remote code execution vulnerability in Oracle Database](https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution)  #Tenable Blog
+> **来源**: [ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again](https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/)  #ZDNet Security
 
-### 📰 10. Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards
+### 📰 10. Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks
 
-Discover how the winning open-source AI agents, skills, and MCP servers of the inaugural Agentic Cyber Awards can help your team codify security expertise, empower AI to reason across your security data, and orchestrate multi-step agentic workflows end-to-end. Key takeawaysThe Agentic Cyber Awards c
+Here’s how to access them, and why they could spell trouble for Siri AI.
 
-> **来源**: [Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards](https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners)  #Tenable Blog
+> **来源**: [Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks](https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/)  #ZDNet Security
 
 ---
 
