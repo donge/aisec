@@ -1,69 +1,69 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2026-12-19
+# 🤖🔒 AI+安全日报 | 2026-12-20
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. Cisco patched a major VPN security hole in September, but didn’t tell customers until mid-December
+### 📰 1. Barracuda email gateways are under attack again; this time, attackers can erase the logs
 
-Cisco on Wednesday issued an advisory about an ultra-severe authentication hole, with a CVSS score of 10.0, that allowed unauthenticated access via its VPN. Cisco also said that the bug was being actively exploited as of an unspecified date in November. The good news is that Cisco had already create
+The very gateways meant to protect enterprise email continue to be active targets for threat actors in their own right. Case in point: Cybersecurity company Barracuda has disclosed yet another critical flaw affecting its Email Security Gateway (ESG) appliance. If exploited, it could allow a remote, 
 
-> **来源**: [Cisco patched a major VPN security hole in September, but didn’t tell customers until mid-December](https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html)  #CSO Online
+> **来源**: [Barracuda email gateways are under attack again; this time, attackers can erase the logs](https://www.csoonline.com/article/4263329/barracuda-email-gateways-are-under-attack-again-this-time-attackers-can-erase-the-logs.html)  #CSO Online
 
-### 📰 2. Attackers will know more about your software’s flaws than you do in 2027
+### 📰 2. Critical VMware vulnerabilities allow code execution on the host
 
-AI has made it cheap and easy to find the flaws buried in an organization’s software. And after twenty years of layering code changes, open-source dependencies and new tools on top, many businesses understand very little about where these flaws actually lie. In 2027, that blind spot will become atta
+Broadcom on Thursday published advisories about four critical vulnerabilities in VMware, but the good news is that there are no reports, yet, of active exploitation, and Broadcom has issued patches for three of the four. The first advisory featured 13 fixes, including those for three critical issues
 
-> **来源**: [Attackers will know more about your software’s flaws than you do in 2027](https://www.csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html)  #CSO Online
+> **来源**: [Critical VMware vulnerabilities allow code execution on the host](https://www.csoonline.com/article/4263252/broadcom-issues-advisories-about-four-critical-vmware-vulnerabilities.html)  #CSO Online
 
-### 📰 3. CVE-2026-131524: Frequently asked questions about the Cisco Secure Firewall ASA and FTD VPN web server RCE vulnerability
+### 📰 3. Critical Cisco Vulnerability Under Active Exploitation
 
-CVE-2026-131524, a maximum severity heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD Software, could allow an unauthenticated attacker to execute code as root, and Cisco says it has been exploited in the wild.Key takeawaysCVE-2026-131524 is a CVSS 10.0 heap-based
+A maximum-severity bug in Cisco products has been exploited for days before patches were made available
 
-> **来源**: [CVE-2026-131524: Frequently asked questions about the Cisco Secure Firewall ASA and FTD VPN web server RCE vulnerability](https://www.tenable.com/blog/cve-2026-131524-frequently-asked-questions-about-the-cisco-secure-firewall-asa-and-ftd-vpn-web)  #Tenable Blog
+> **来源**: [Critical Cisco Vulnerability Under Active Exploitation](https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/)  #Infosecurity Magazine
 
-### ⚠️ 4. CVE-2026-136597 [HIGH 8.1]
+### 📰 4. AI-assisted attack poisons German engine software to hit hundreds of orgs
 
-SuiteCRM before 7.15.3 and 8.0.0 before 8.10.3 contains a broken access control vulnerability in the SecurityGroups module where the MassAssign action handler (modules/SecurityGroups/MassAssign.php) fails to enforce server-side authorization checks, allowing any authenticated low-privileged user to 
+Diagnostic software for DEUTZ AG industrial engines had its update mechanism hijacked earlier this month to deliver credential-stealing malware to more than 1,000 devices across hundreds of organizations. The attackers likely used an agentic offensive framework (AOF) derived from ARTEX to rapidly ad
 
-> **来源**: [CVE-2026-136597 [HIGH 8.1]](https://nvd.nist.gov/vuln/detail/CVE-2026-136597)  CVSS 8.1 HIGH · #NVD · #漏洞
+> **来源**: [AI-assisted attack poisons German engine software to hit hundreds of orgs](https://www.csoonline.com/article/4261426/ai-assisted-attack-poisons-german-engine-software-to-hit-hundreds-of-orgs.html)  #CSO Online
 
-### 📰 5. PHP patches 15 more flaws, but not every server is in the line of fire
+### 📰 5. Key takeaways from Black Hat Europe 2026
 
-The PHP development team has released security updates fixing 15 vulnerabilities across all supported versions of the popular scripting language, including five critical flaws that could expose web servers to remote code execution, command injection and SQL injection attacks. The fixes arrive just t
+The great and the good of the infosecurity community gathered in London last week to hear the latest about AI security, cyber conflict, and resilience. Here are some of the top takeaways from the pre-Christmas security fair that CISOs should consider while developing their cybersecurity strategies. 
 
-> **来源**: [PHP patches 15 more flaws, but not every server is in the line of fire](https://www.csoonline.com/article/4263185/php-patches-15-more-flaws-but-not-every-server-is-in-the-line-of-fire.html)  #CSO Online
+> **来源**: [Key takeaways from Black Hat Europe 2026](https://www.csoonline.com/article/4261224/key-takeaways-from-black-hat-europe-2026.html)  #CSO Online
 
-### 📰 6. Employee Readiness for AI Cyber Threats Falls Short
+### 📰 6. Microsoft joins tech industry push for faster post-quantum encryption adoption
 
-A Fortinet survey highlighted growing security concerns among IT leaders around employees use of AI tools, and ability to identify AI-driven attacks
+Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation alliance to standardize the switch. The post Microsoft joins tech industry push for faster post-quantum encryption adoption appeared first on CyberScoop.
 
-> **来源**: [Employee Readiness for AI Cyber Threats Falls Short](https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/)  #Infosecurity Magazine
+> **来源**: [Microsoft joins tech industry push for faster post-quantum encryption adoption](https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/)  #CyberScoop
 
-### ⚠️ 7. CVE-2026-143980 [CRITICAL 9.8]
+### 📰 7. North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI
 
-MistServer before 3.13.1 contains a server-side request forgery vulnerability in the RTMP output handler that allows unauthenticated viewers to make the server issue HEAD and GET requests to attacker-chosen URLs by supplying the audio parameter in the play stream name, which is passed directly to HT
+The FBI said the North Korean actor TraderTraitor lured crypto company developers into installing malware after advertising jobs under a fake company
 
-> **来源**: [CVE-2026-143980 [CRITICAL 9.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-143980)  CVSS 9.8 CRITICAL · #NVD · #漏洞
+> **来源**: [North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI](https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/)  #Infosecurity Magazine
 
-### 📰 8. Hostelworld admits breach after guests are hit by WhatsApp booking scam
+### 📰 8. Vibecoding comes to the mercenary spyware business
 
-Hostelworld has confirmed that hackers accessed guests' names, phone numbers and booking details. Scammers are now using that data to send convincing WhatsApp messages that ask travellers to pay for their bookings again. Read more in my article on the Hot for Security blog.
+Candiru’s use of AI might have helped researchers uncover an exploit, but it could be a sign of things to come, with firms becoming more agile. The post Vibecoding comes to the mercenary spyware business appeared first on CyberScoop.
 
-> **来源**: [Hostelworld admits breach after guests are hit by WhatsApp booking scam](https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam)  #Graham Cluley
+> **来源**: [Vibecoding comes to the mercenary spyware business](https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/)  #CyberScoop
 
-### 📰 9. ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again
+### 📰 9. Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker
 
-Now due in spring 2027, the smart speaker is expected to boast at least one business application.
+Researchers hid Tetris, Frogger, and NetHack inside a hacked cloud account and promised the password to any AI hacker who could win. Some agents ignored the data it was sent in to steal and spent hours gaming instead. Meanwhile, scammers are stealing women's videos and swapping in AI-generated goth 
 
-> **来源**: [ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again](https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/)  #ZDNet Security
+> **来源**: [Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker](https://grahamcluley.com/smashing-security-podcast-497/)  #Graham Cluley
 
-### 📰 10. Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks
+### 📰 10. ESET identifies new wiper malware targeting Israeli critical infrastructure
 
-Here’s how to access them, and why they could spell trouble for Siri AI.
+The company does not attribute the event to a known state agency or hacking group, but said the malicious code used shares technical overlaps with previous Iranian campaigns. The post ESET identifies new wiper malware targeting Israeli critical infrastructure appeared first on CyberScoop.
 
-> **来源**: [Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks](https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/)  #ZDNet Security
+> **来源**: [ESET identifies new wiper malware targeting Israeli critical infrastructure](https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/)  #CyberScoop
 
 ---
 
