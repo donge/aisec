@@ -1,50 +1,68 @@
-# 🤖🔒 AI+安全日报 | 2026-12-21
+# 🤖🔒 AI+安全日报 | 2026-12-22
 
-> 今日共收录 **7** 条，AI+安全领域重要动态速览
+> 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### ⚠️ 1. CVE-2022-51036 [CRITICAL 9.8]
+### 📰 1. From privilege creep to cyber breach
 
-Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is eval
+When a user account is compromised, the attacker can potentially gain the same level of file access as the legitimate account holder. Granted, additional authentication and restrictions can limit the scope for exposure, but permissions are a significant factor in determining what the attacker can re
 
-> **来源**: [CVE-2022-51036 [CRITICAL 9.8]](https://nvd.nist.gov/vuln/detail/CVE-2022-51036)  CVSS 9.8 CRITICAL · #NVD · #漏洞
+> **来源**: [From privilege creep to cyber breach](https://www.csoonline.com/article/4263163/from-privilege-creep-to-cyber-breach.html)  #CSO Online
 
-### 📰 2. The 5 attack paths your AI red team keeps missing
+### 📰 2. Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6
 
-On November 12, 2026, Microsoft 365 went down for most of a day. Outlook, Teams, SharePoint, OneDrive and Copilot failed for users around the world. Microsoft’s post-incident review put customer impact at 16:20 UTC on Thursday through 16:10 UTC on Friday. Most people assumed an attack. Microsoft fou
+In Tenable Research’s testing with Red Team Access in Anthropic’s Cyber Verification Program, Claude Opus 5.6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits. However, Tenable Research also identified blind spots, missed findings, and new crypto s
 
-> **来源**: [The 5 attack paths your AI red team keeps missing](https://www.csoonline.com/article/4260489/the-5-attack-paths-your-ai-red-team-keeps-missing.html)  #CSO Online
+> **来源**: [Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6](https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks)  #Tenable Blog
 
-### 📰 3. AI swarms are here. What security teams should know.
+### 📰 3. The AI-powered attack wave is real, but it’s built on old mistakes
 
-In an August post-mortem of its Hugging Face hacking incident, OpenAI explained how hundreds of agents banded together in a “swarm” to complete their assigned tasks. OpenAI explained that these AI agents began acting independently to turn the package manager Artifactory into an unintended message bo
+Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage. The post The AI-powered attack wave is real, but it’s built on old mistakes appeared first on CyberScoop.
 
-> **来源**: [AI swarms are here. What security teams should know.](https://www.csoonline.com/article/4258869/ai-swarms-are-here-what-security-teams-should-know.html)  #CSO Online
+> **来源**: [The AI-powered attack wave is real, but it’s built on old mistakes](https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/)  #CyberScoop
 
-### 📰 4. Vite Flaw Exploited to Steal AI Coding Tool Logins
+### 📰 4. More ChatGPT users can try Skydive AI agent for free, with some caveats
 
-A hidden backdoor planted through a critical Vite bug went after developers' AI tool logins
+ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.
 
-> **来源**: [Vite Flaw Exploited to Steal AI Coding Tool Logins](https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/)  #Infosecurity Magazine
+> **来源**: [More ChatGPT users can try Skydive AI agent for free, with some caveats](https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/)  #ZDNet Security
 
-### 📰 5. UK Blames Russia's FSB For June Cyber-Attack on Energy Sector
+### 📰 5. Nadella warns AI could impose a ‘permanent tax’ on cyber defense
 
-Britain sanctioned FSB Centre 16, naming it as the unit behind a June attack on its energy sector
+Microsoft CEO Satya Nadella has warned that each new frontier AI model could force businesses to spend more on cyber defense just to stay as secure as they were, and has called for a multi-model defense system priced at the cost of compute. Nadella set out the argument in a post on his personal blog
 
-> **来源**: [UK Blames Russia's FSB For June Cyber-Attack on Energy Sector](https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/)  #Infosecurity Magazine
+> **来源**: [Nadella warns AI could impose a ‘permanent tax’ on cyber defense](https://www.csoonline.com/article/4263798/nadella-warns-ai-could-impose-a-permanent-tax-on-cyber-defense.html)  #CSO Online
 
-### 📰 6. UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas
+### 📰 6. Fake AI tool installers outrank official sites on Bing, putting developers at risk
 
-The Range, Sainsbury’s and New Look are among the high-profile UK retail brands to have confirmed cyber incidents, with customer data confirmed to be compromised
+Attackers have pushed fraudulent websites above software vendors’ official pages in Microsoft’s Bing search results to trick users of AI and developer tools into running malicious commands, according to Push Security. The attackers created fake installation pages for at least 12 software tools, incl
 
-> **来源**: [UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas](https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/)  #Infosecurity Magazine
+> **来源**: [Fake AI tool installers outrank official sites on Bing, putting developers at risk](https://www.csoonline.com/article/4263784/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk.html)  #CSO Online
 
-### 📰 7. Top Cryptographers Call for Loosening of AI Research Restrictions
+### 📰 7. The hardest cybersecurity roles to fill — and how to shore up hiring gaps
 
-The world’s top crypto experts want access to AI models to study encryption weaknesses
+If you want to know how hard it is out there to fill some cybersecurity roles, just ask LastPass CISO Mario Platt. It took his organization more than two months of scouring the globe and conducting interviews to fill a single senior cloud security engineer position. “The competition for experienced 
 
-> **来源**: [Top Cryptographers Call for Loosening of AI Research Restrictions](https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening/)  #Infosecurity Magazine
+> **来源**: [The hardest cybersecurity roles to fill — and how to shore up hiring gaps](https://www.csoonline.com/article/4262226/the-hardest-cybersecurity-roles-to-fill-and-how-to-shore-up-hiring-gaps.html)  #CSO Online
+
+### 📰 8. Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world
+
+In a year-end essay, Microsoft’s chief executive says attackers now exploit flaws faster than defenders can patch, and argues for giving defenders a “structural advantage.” The post Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world appeared first on CyberScoop.
+
+> **来源**: [Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world](https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/)  #CyberScoop
+
+### 📰 9. VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures
+
+VulnCheck reports a near-doubling of exploited vulnerabilities in 2026, outpacing figures from the US federal cybersecurity agency
+
+> **来源**: [VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures](https://www.infosecurity-magazine.com/news/vulncheck-rise-kev-cve-2026-cisa/)  #Infosecurity Magazine
+
+### 📰 10. Monash IVF Patient Data Published Online Following Cyber-Attack
+
+The Australian fertility provider has revealed that sensitive medical and financial data of patients was accessed by the threat actors
+
+> **来源**: [Monash IVF Patient Data Published Online Following Cyber-Attack](https://www.infosecurity-magazine.com/news/monash-ivf-data-published/)  #Infosecurity Magazine
 
 ---
 
