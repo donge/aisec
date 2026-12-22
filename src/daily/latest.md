@@ -1,69 +1,69 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2026-12-22
+# 🤖🔒 AI+安全日报 | 2026-12-23
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. From privilege creep to cyber breach
+### 📰 1. OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount
 
-When a user account is compromised, the attacker can potentially gain the same level of file access as the legitimate account holder. Granted, additional authentication and restrictions can limit the scope for exposure, but permissions are a significant factor in determining what the attacker can re
+OpenAI released GPT‑6.2 Cyber, “our strongest model for finding exploits, patching associated bugs, and red-teaming the robustness of its own patches,” the company said. The AI giant is also expanding access to three of its most capable general-purpose models with “fewer refusals for cybersecurity t
 
-> **来源**: [From privilege creep to cyber breach](https://www.csoonline.com/article/4263163/from-privilege-creep-to-cyber-breach.html)  #CSO Online
+> **来源**: [OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount](https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html)  #CSO Online
 
-### 📰 2. Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6
+### 📰 2. Another ServiceNow sandbox escape raises questions about platform security
 
-In Tenable Research’s testing with Red Team Access in Anthropic’s Cyber Verification Program, Claude Opus 5.6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits. However, Tenable Research also identified blind spots, missed findings, and new crypto s
+ServiceNow’s sandbox has broken again, and this time attackers pounced before the company could remediate. The company has disclosed CVE-2026-138442, a critical sandbox escape that it said had “limited exploitation” before a fix was deployed. Affected customers were notified directly. Along with thi
 
-> **来源**: [Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6](https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks)  #Tenable Blog
+> **来源**: [Another ServiceNow sandbox escape raises questions about platform security](https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html)  #CSO Online
 
-### 📰 3. The AI-powered attack wave is real, but it’s built on old mistakes
+### 📰 3. Shai-Hulud-like worm targeting AI agents via GitHub
 
-Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage. The post The AI-powered attack wave is real, but it’s built on old mistakes appeared first on CyberScoop.
+Security researchers have discovered a Shai-Hulud-like worm that is targeting AI agents. More than 400 repositories across about 50 hijacked GitHub accounts now carry the AI Hulud kit, up from the 385 first reported by researchers from AIR Security. All but three of the planted repositories still ca
 
-> **来源**: [The AI-powered attack wave is real, but it’s built on old mistakes](https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/)  #CyberScoop
+> **来源**: [Shai-Hulud-like worm targeting AI agents via GitHub](https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html)  #CSO Online
 
-### 📰 4. More ChatGPT users can try Skydive AI agent for free, with some caveats
+### 📰 4. Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities
 
-ChatGPT Plus and Business Standard users can sample Skydive for free, but access is limited and ends in early January.
+A Russian hacker who helped fund attacks on oil and gas facilities, and helped pitch the gang to buyers including the Russian government, has been sentenced to over eight years in prison. Read more in my article on the Hot for Security blog.
 
-> **来源**: [More ChatGPT users can try Skydive AI agent for free, with some caveats](https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/)  #ZDNet Security
+> **来源**: [Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities](https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years)  #Graham Cluley
 
-### 📰 5. Nadella warns AI could impose a ‘permanent tax’ on cyber defense
+### ⚠️ 5. CVE-2026-108369 [HIGH 7.5]
 
-Microsoft CEO Satya Nadella has warned that each new frontier AI model could force businesses to spend more on cyber defense just to stay as secure as they were, and has called for a multi-model defense system priced at the cost of compute. Nadella set out the argument in a post on his personal blog
+IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote attacker to obtain sensitive information due to improper authentication.
 
-> **来源**: [Nadella warns AI could impose a ‘permanent tax’ on cyber defense](https://www.csoonline.com/article/4263798/nadella-warns-ai-could-impose-a-permanent-tax-on-cyber-defense.html)  #CSO Online
+> **来源**: [CVE-2026-108369 [HIGH 7.5]](https://nvd.nist.gov/vuln/detail/CVE-2026-108369)  CVSS 7.5 HIGH · #NVD · #漏洞
 
-### 📰 6. Fake AI tool installers outrank official sites on Bing, putting developers at risk
+### 📰 6. AI agents are accelerating cyberattacks against states. Can they keep up?
 
-Attackers have pushed fraudulent websites above software vendors’ official pages in Microsoft’s Bing search results to trick users of AI and developer tools into running malicious commands, according to Push Security. The attackers created fake installation pages for at least 12 software tools, incl
+The post AI agents are accelerating cyberattacks against states. Can they keep up? appeared first on CyberScoop.
 
-> **来源**: [Fake AI tool installers outrank official sites on Bing, putting developers at risk](https://www.csoonline.com/article/4263784/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk.html)  #CSO Online
+> **来源**: [AI agents are accelerating cyberattacks against states. Can they keep up?](https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/)  #CyberScoop
 
-### 📰 7. The hardest cybersecurity roles to fill — and how to shore up hiring gaps
+### 📰 7. USPS confirms cyberattack after extortion group claims theft of customer, employee data
 
-If you want to know how hard it is out there to fill some cybersecurity roles, just ask LastPass CISO Mario Platt. It took his organization more than two months of scouring the globe and conducting interviews to fill a single senior cloud security engineer position. “The competition for experienced 
+The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records. The post USPS confirms cyberattack after extortion group claims theft of customer, employee data appea
 
-> **来源**: [The hardest cybersecurity roles to fill — and how to shore up hiring gaps](https://www.csoonline.com/article/4262226/the-hardest-cybersecurity-roles-to-fill-and-how-to-shore-up-hiring-gaps.html)  #CSO Online
+> **来源**: [USPS confirms cyberattack after extortion group claims theft of customer, employee data](https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/)  #CyberScoop
 
-### 📰 8. Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world
+### 📰 8. Ivanti takes ITSM cloud offline after automated attack using AI tools
 
-In a year-end essay, Microsoft’s chief executive says attackers now exploit flaws faster than defenders can patch, and argues for giving defenders a “structural advantage.” The post Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world appeared first on CyberScoop.
+The intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service. The post Ivanti takes ITSM cloud offline after automated attack using AI tools appeared first on CyberScoop.
 
-> **来源**: [Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world](https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/)  #CyberScoop
+> **来源**: [Ivanti takes ITSM cloud offline after automated attack using AI tools](https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/)  #CyberScoop
 
-### 📰 9. VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures
+### 📰 9. Apple just patched a zero-day flaw tied to targeted attacks – update ASAP
 
-VulnCheck reports a near-doubling of exploited vulnerabilities in 2026, outpacing figures from the US federal cybersecurity agency
+All Apple users should install the latest update to patch a serious security flaw. Here’s why.
 
-> **来源**: [VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures](https://www.infosecurity-magazine.com/news/vulncheck-rise-kev-cve-2026-cisa/)  #Infosecurity Magazine
+> **来源**: [Apple just patched a zero-day flaw tied to targeted attacks – update ASAP](https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/)  #ZDNet Security
 
-### 📰 10. Monash IVF Patient Data Published Online Following Cyber-Attack
+### 📰 10. Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge
 
-The Australian fertility provider has revealed that sensitive medical and financial data of patients was accessed by the threat actors
+The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today
 
-> **来源**: [Monash IVF Patient Data Published Online Following Cyber-Attack](https://www.infosecurity-magazine.com/news/monash-ivf-data-published/)  #Infosecurity Magazine
+> **来源**: [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)  #Krebs on Security
 
 ---
 
