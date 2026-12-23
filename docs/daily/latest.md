@@ -1,68 +1,68 @@
-# 🤖🔒 AI+安全日报 | 2026-12-23
+# 🤖🔒 AI+安全日报 | 2026-12-24
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount
+### 📰 1. AI is compounding security debt and orgs will pay for it in breaches
 
-OpenAI released GPT‑6.2 Cyber, “our strongest model for finding exploits, patching associated bugs, and red-teaming the robustness of its own patches,” the company said. The AI giant is also expanding access to three of its most capable general-purpose models with “fewer refusals for cybersecurity t
+With LLMs driving record surges in vulnerability disclosures, most organizations have struggled to patch fast enough, resulting in increasing security debt at a time when attackers are beginning to employ autonomous AI frameworks to exploit weaknesses at machine speed. In its 2026 State of Software 
 
-> **来源**: [OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount](https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html)  #CSO Online
+> **来源**: [AI is compounding security debt and orgs will pay for it in breaches](https://www.csoonline.com/article/4263346/ai-is-compounding-security-debt-and-orgs-will-pay-for-it-in-breaches.html)  #CSO Online
 
-### 📰 2. Another ServiceNow sandbox escape raises questions about platform security
+### 📰 2. Transform your traditional SOC into a proactive agentic security force
 
-ServiceNow’s sandbox has broken again, and this time attackers pounced before the company could remediate. The company has disclosed CVE-2026-138442, a critical sandbox escape that it said had “limited exploitation” before a fix was deployed. Affected customers were notified directly. Along with thi
+Every morning, the analysts in your security operations center (SOC) arrive, ready to handle the cyber thieves. It’s valiant work, critical to your organization’s success. So why does it increasingly feel like riding horseback onto the battlefield holding old-fashioned rifles while the enemy fires l
 
-> **来源**: [Another ServiceNow sandbox escape raises questions about platform security](https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html)  #CSO Online
+> **来源**: [Transform your traditional SOC into a proactive agentic security force](https://www.csoonline.com/article/4265006/transform-your-traditional-soc-into-a-proactive-agentic-security-force.html)  #CSO Online
 
-### 📰 3. Shai-Hulud-like worm targeting AI agents via GitHub
+### 📰 3. How to fight AI with AI
 
-Security researchers have discovered a Shai-Hulud-like worm that is targeting AI agents. More than 400 repositories across about 50 hijacked GitHub accounts now carry the AI Hulud kit, up from the 385 first reported by researchers from AIR Security. All but three of the planted repositories still ca
+Threats have an unfair advantage. Today’s security operations center (SOC) was designed for a different era, where the adversary was human, moved at human speed, and made human mistakes. Today, AI-powered adversaries operate by different rules, unhindered by time, fatigue, or cognitive bandwidth. Mo
 
-> **来源**: [Shai-Hulud-like worm targeting AI agents via GitHub](https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html)  #CSO Online
+> **来源**: [How to fight AI with AI](https://www.csoonline.com/article/4265016/how-to-fight-ai-with-ai.html)  #CSO Online
 
-### 📰 4. Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities
+### 📰 4. Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway
 
-A Russian hacker who helped fund attacks on oil and gas facilities, and helped pitch the gang to buyers including the Russian government, has been sentenced to over eight years in prison. Read more in my article on the Hot for Security blog.
+Tenable Research uncovered a chain of vulnerabilities in GCP’s API management platform, Apigee, that could have allowed an attacker with routine API proxy-deployment permissions to escape the runtime sandbox, take over a victim’s entire Apigee organization, and ultimately read sensitive data belongi
 
-> **来源**: [Russian hacker jailed for over 8 years after offering to sell attacks on US and European energy facilities](https://www.bitdefender.com/en-us/blog/hotforsecurity/russian-energy-hacker-jailed-8-years)  #Graham Cluley
+> **来源**: [Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway](https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway)  #Tenable Blog
 
-### ⚠️ 5. CVE-2026-108369 [HIGH 7.5]
+### 📰 5. W3C’s HTML checker checked hackers into its internal network
 
-IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote attacker to obtain sensitive information due to improper authentication.
+The World Wide Web Consortium (W3C), which is responsible for developing web standards, is replacing credentials across its infrastructure after hackers exploited a critical vulnerability in its public HTML validator to break into its internal network. “On 19 and 20 December 2026, an attacker gained
 
-> **来源**: [CVE-2026-108369 [HIGH 7.5]](https://nvd.nist.gov/vuln/detail/CVE-2026-108369)  CVSS 7.5 HIGH · #NVD · #漏洞
+> **来源**: [W3C’s HTML checker checked hackers into its internal network](https://www.csoonline.com/article/4264889/w3cs-html-checker-checked-hackers-into-its-internal-network.html)  #CSO Online
 
-### 📰 6. AI agents are accelerating cyberattacks against states. Can they keep up?
+### 📰 6. Palo Alto Networks to buy offensive AI security startup Terra Security
 
-The post AI agents are accelerating cyberattacks against states. Can they keep up? appeared first on CyberScoop.
+The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them. The post Palo Alto Networks to buy offensive AI security startup Terra Security appeared first on CyberScoop.
 
-> **来源**: [AI agents are accelerating cyberattacks against states. Can they keep up?](https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/)  #CyberScoop
+> **来源**: [Palo Alto Networks to buy offensive AI security startup Terra Security](https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/)  #CyberScoop
 
-### 📰 7. USPS confirms cyberattack after extortion group claims theft of customer, employee data
+### ⚠️ 7. CVE-2026-124640 [HIGH 8.1]
 
-The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records. The post USPS confirms cyberattack after extortion group claims theft of customer, employee data appea
+The Backup and Staging by WP Time Capsule WordPress plugin before 1.22.30 does not escape the database connection details it writes into a PHP configuration file generated by a restore helper it copies into the web root during a restore, and that helper requires no authentication, allowing unauthent
 
-> **来源**: [USPS confirms cyberattack after extortion group claims theft of customer, employee data](https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/)  #CyberScoop
+> **来源**: [CVE-2026-124640 [HIGH 8.1]](https://nvd.nist.gov/vuln/detail/CVE-2026-124640)  CVSS 8.1 HIGH · #NVD · #漏洞
 
-### 📰 8. Ivanti takes ITSM cloud offline after automated attack using AI tools
+### 📰 8. Smashing Security podcast #498: Christmas special 2026
 
-The intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service. The post Ivanti takes ITSM cloud offline after automated attack using AI tools appeared first on CyberScoop.
+It's the Smashing Security Christmas special, and it's also the show's 10th anniversary! To celebrate, Graham has dropped the cybersecurity news this week and is running a festive quiz instead. Lianne Potter and Geoff White add entries to the Bletchley English Dictionary, mangle a security-themed "T
 
-> **来源**: [Ivanti takes ITSM cloud offline after automated attack using AI tools](https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/)  #CyberScoop
+> **来源**: [Smashing Security podcast #498: Christmas special 2026](https://grahamcluley.com/smashing-security-podcast-498/)  #Graham Cluley
 
-### 📰 9. Apple just patched a zero-day flaw tied to targeted attacks – update ASAP
+### 📰 9. Ivanti Takes ITSM Service Offline After ARTEX Attack
 
-All Apple users should install the latest update to patch a serious security flaw. Here’s why.
+Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack
 
-> **来源**: [Apple just patched a zero-day flaw tied to targeted attacks – update ASAP](https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/)  #ZDNet Security
+> **来源**: [Ivanti Takes ITSM Service Offline After ARTEX Attack](https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/)  #Infosecurity Magazine
 
-### 📰 10. Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge
+### 📰 10. Duke University and CMU Restrict Online Access After AI Attacks
 
-The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today
+Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks
 
-> **来源**: [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)  #Krebs on Security
+> **来源**: [Duke University and CMU Restrict Online Access After AI Attacks](https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/)  #Infosecurity Magazine
 
 ---
 
