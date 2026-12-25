@@ -1,68 +1,68 @@
-# 🤖🔒 AI+安全日报 | 2026-12-25
+# 🤖🔒 AI+安全日报 | 2026-12-26
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks
+### 📰 1. Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities
 
-ARTEX, the AI-powered framework linked to attacks on organizations globally, may be less dangerous than its fearsome reputation suggests, according to recent research. ARTEX is an open-source pentesting framework that works with whichever LLM the operator selects. Its developer pulled its public rep
+Zero-day vulnerabilities in PaperCut NG/MF are being exploited in targeted attacks on internet-facing servers. Fixes are scheduled for December 28, and PaperCut advises customers to block internet access to these servers until then.Key takeawaysPaperCut says it knows of targeted attacks on internet-
 
-> **来源**: [Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks](https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html)  #CSO Online
+> **来源**: [Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities](https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities)  #Tenable Blog
 
-### 📰 2. Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex
+### 📰 2. MongoDB’s Christmas gift: Two Critical account takeover flaws amidst a herd of CVEs
 
-Palo Alto Networks plans to acquire Terra Security, whose AI agents continuously attack an organization’s own live systems to show which vulnerabilities can be exploited, in a deal that would bring offensive testing into its Cortex security operations platform. The acquisition is intended “to unite 
+One look-alike letter in a username is all it could take for an attacker to hijack MongoDB Ops Manager. The database company has disclosed a flaw that could allow an attacker without a login to register a username that differs from a legitimate user’s by a single Unicode character, receive a reset t
 
-> **来源**: [Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex](https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html)  #CSO Online
+> **来源**: [MongoDB’s Christmas gift: Two Critical account takeover flaws amidst a herd of CVEs](https://www.csoonline.com/article/4265188/mongodbs-christmas-gift-two-critical-account-takeover-flaws-amidst-a-herd-of-cves.html)  #CSO Online
 
-### 📰 3. PyMilvus release hijacked to target cloud and AI developer credentials
+### 📰 3. CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor
 
-A malicious version of PyMilvus, the official Python SDK for Zilliz’s open-source Milvus vector database, put cloud, source code and AI tool credentials at risk after attackers published it through the project’s own release pipeline, security researchers have warned. The compromised release version 
+Google Security disclosed a backdoor in anacron, a Linux job scheduler packaged by Debian, that can run one specific payload as root. Affected versions reached Kali Linux and shipped with Ubuntu 26.10 Desktop. Debian's stable releases and Ubuntu's LTS releases are not affected.Key takeawaysCVE-2026-
 
-> **来源**: [PyMilvus release hijacked to target cloud and AI developer credentials](https://www.csoonline.com/article/4264866/pymilvus-release-hijacked-to-target-cloud-and-ai-developer-credentials.html)  #CSO Online
+> **来源**: [CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor](https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor)  #Tenable Blog
 
-### 📰 4. Demon Cookies AiTM campaign exploits calendar invites to keep Microsoft 365 phishing links alive
+### 📰 4. Village Roadshow fortifies entertainment empire with AI-powered cybersecurity
 
-Attackers used fake Adobe Sign requests and calendar invitations to target Microsoft 365 users in a phishing campaign involving a previously undocumented toolkit, cybersecurity firm ZeroBEC said. ZeroBEC identified the kit, called Demon Cookies, as an adversary-in-the-middle (AiTM) phishing tool. Su
+Melbourne-based Village Roadshow Limited, a premier entertainment conglomerate, is no stranger to complex IT infrastructure and security challenges. Its subsidiary, Village Roadshow Theme Parks, operates major Gold Coast attractions like Warner Bros. Movie World and Sea World and manages Village Roa
 
-> **来源**: [Demon Cookies AiTM campaign exploits calendar invites to keep Microsoft 365 phishing links alive](https://www.csoonline.com/article/4264772/demon-cookies-aitm-campaign-exploits-calendar-invites-to-keep-microsoft-365-phishing-links-alive.html)  #CSO Online
+> **来源**: [Village Roadshow fortifies entertainment empire with AI-powered cybersecurity](https://www.csoonline.com/article/4265011/village-roadshow-fortifies-entertainment-empire-with-ai-powered-cybersecurity.html)  #CSO Online
 
-### ⚠️ 5. CVE-2026-70625 [HIGH 8.1]
+### 📰 5. Your AI coding agent’s next skill could be a malware delivery system
 
-Teable self-hosted 1.7.0 through 1.10.0, including release build release.2026-12-19T13-35-10Z.4428, contains an insecure default initialization vulnerability in the backend authentication configuration that allows unauthenticated remote attackers to forge valid authentication tokens. When neither BA
+Developers want to put AI coding agents to work, and they’re turning to reusable, easy-to-install, peer-trusted skills to do so. But those skills are quickly becoming malware delivery systems. Researchers have discovered a “massive” campaign that dresses malicious skills up as legitimate ones to del
 
-> **来源**: [CVE-2026-70625 [HIGH 8.1]](https://nvd.nist.gov/vuln/detail/CVE-2026-70625)  CVSS 8.1 HIGH · #NVD · #漏洞
+> **来源**: [Your AI coding agent’s next skill could be a malware delivery system](https://www.csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html)  #CSO Online
 
-### ⚠️ 6. CVE-2026-145459 [HIGH 7]
+### 📰 6. Ivanti takes ITSM cloud service offline, urges customers to rotate credentials
 
-The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been expl
+Ivanti has disabled its IT Service Management (ITSM) cloud service and is asking customers to rotate any credentials they shared with the platform, after the company’s investigation into an ARTEX-driven cyberattack revealed that hackers had accessed a database used by the platform to store customer 
 
-> **来源**: [CVE-2026-145459 [HIGH 7]](https://nvd.nist.gov/vuln/detail/CVE-2026-145459)  CVSS 7 HIGH · #NVD · #漏洞
+> **来源**: [Ivanti takes ITSM cloud service offline, urges customers to rotate credentials](https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html)  #CSO Online
 
-### 📰 7. Pentagon unveils new cyber strategy that highlights AI threats and opportunities
+### 📰 7. Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks
 
-The long-awaited document was signed off by Secretary of Defense Pete Hegseth. The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop.
+We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42.
 
-> **来源**: [Pentagon unveils new cyber strategy that highlights AI threats and opportunities](https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/)  #CyberScoop
+> **来源**: [Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks](https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/)  #Unit 42
 
-### 📰 8. CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix
+### 📰 8. Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2
 
-Agencies must fix the critical flaw by December 25 and check whether attackers got in first
+Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory. The post Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2 appeared first on Unit 42.
 
-> **来源**: [CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix](https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/)  #Infosecurity Magazine
+> **来源**: [Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2](https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/)  #Unit 42
 
-### 📰 9. Apple patches iPhone flaws, including one suspected in targeted attacks
+### 📰 9. Booba Project: A New Extortion Group Targeting Healthcare
 
-The MobileBackup zero-day may have been used in targeted attacks that leveraged spyware. The post Apple patches iPhone flaws, including one suspected in targeted attacks appeared first on CyberScoop.
+Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42.
 
-> **来源**: [Apple patches iPhone flaws, including one suspected in targeted attacks](https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/)  #CyberScoop
+> **来源**: [Booba Project: A New Extortion Group Targeting Healthcare](https://unit42.paloaltonetworks.com/booba-project-extortion/)  #Unit 42
 
-### 📰 10. Scores of US Government Sites Compromised by NemesIIS and ARTEX
+### 📰 10. MI6 Boss Warns of “Complex Cyber Disruption Ahead”
 
-A Chinese threat actor has accessed 80+ US government sites exploiting NemesIIS with ARTEX
+Secret Intelligence Service chief Blaise Metreweli wants AI vendors to invest more in defensive planning
 
-> **来源**: [Scores of US Government Sites Compromised by NemesIIS and ARTEX](https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/)  #Infosecurity Magazine
+> **来源**: [MI6 Boss Warns of “Complex Cyber Disruption Ahead”](https://www.infosecurity-magazine.com/news/mi6-boss-warns-complex-cyber/)  #Infosecurity Magazine
 
 ---
 
