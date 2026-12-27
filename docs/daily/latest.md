@@ -1,68 +1,68 @@
-# 🤖🔒 AI+安全日报 | 2026-12-27
+# 🤖🔒 AI+安全日报 | 2026-12-28
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### ⚠️ 1. CVE-2026-158554 [HIGH 7.3]
+### ⚠️ 1. CVE-2026-159283 [HIGH 7.3]
 
-A vulnerability was determined in code-projects Car Rental 1.0. Impacted is an unknown function of the file /includes/forgotpassword.php. This manipulation causes weak password recovery. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized.
+A vulnerability was identified in Canner WrenAI GenBI Classic up to 0.29.2. Affected by this vulnerability is the function saveDataSource of the file wren-ui/src/apollo/server/resolvers/projectResolver.ts of the component wren-ui. The manipulation leads to missing authentication. Remote exploitation
 
-> **来源**: [CVE-2026-158554 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-158554)  CVSS 7.3 HIGH · #NVD · #漏洞
+> **来源**: [CVE-2026-159283 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-159283)  CVSS 7.3 HIGH · #NVD · #漏洞
 
-### ⚠️ 2. CVE-2026-158553 [HIGH 7.5]
+### ⚠️ 2. CVE-2026-124757 [HIGH 7.8]
 
-A vulnerability was found in Open5GS 2.6.6/2.7.7/2.8.0. This issue affects the function ogs_pfcp_parse_msg of the file lib/pfcp/message.c of the component PFCP Message Parser. The manipulation results in missing release of resource. The attack can be launched remotely. The exploit has been made publ
+A flaw was found in needrestart. An unprivileged local attacker can exploit this vulnerability to achieve privilege escalation and execute arbitrary commands with root privileges. The issue stems from unanchored control group (cgroup) path matching, which allows a local user to spoof process ownersh
 
-> **来源**: [CVE-2026-158553 [HIGH 7.5]](https://nvd.nist.gov/vuln/detail/CVE-2026-158553)  CVSS 7.5 HIGH · #NVD · #漏洞
+> **来源**: [CVE-2026-124757 [HIGH 7.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-124757)  CVSS 7.8 HIGH · #NVD · #漏洞
 
-### ⚠️ 3. CVE-2026-158552 [HIGH 7.3]
+### 📰 3. Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs
 
-A vulnerability has been found in Xorux LPAR2RRD up to 8.07. This vulnerability affects unknown code of the file /lpar2rrd-cgi/upgrade.sh of the component Upgrade Handler. The manipulation of the argument upgfile leads to download of code without integrity check. The attack can be initiated remotely
+Oracle addresses 281 CVEs in its December 2026 Critical Security Patch Update with 305 patches, including 40 critical updates.Key TakeawaysThe December 2026 Critical Security Patch Update (CSPU) contains fixes for 281 unique CVEs in 305 security updates40 issues (13.1% of all patches) were assigned 
 
-> **来源**: [CVE-2026-158552 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-158552)  CVSS 7.3 HIGH · #NVD · #漏洞
+> **来源**: [Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs](https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves)  #Tenable Blog
 
-### 📰 4. Anthropic’s AI agents may be able to evade detection while sabotaging internal systems
+### 📰 4. Security testing tripped Azure during mid-December Microsoft outages
 
-AI’s potential to wreak havoc and inflict real-world damage, should it choose to do so, grows ever more profound. METR researchers embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic’s security and oversight measures found that,
+One of Microsoft’s own security scanning activities triggered a latent defect in the Host Agent, a component responsible for managing the health of servers supporting Azure Storage. The resulting failures made some Azure Storage resources unavailable across multiple public cloud regions between 17:2
 
-> **来源**: [Anthropic’s AI agents may be able to evade detection while sabotaging internal systems](https://www.csoonline.com/article/4265151/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems-2.html)  #CSO Online
+> **来源**: [Security testing tripped Azure during mid-December Microsoft outages](https://www.csoonline.com/article/4263809/security-testing-tripped-azure-during-mid-december-microsoft-outages.html)  #CSO Online
 
-### 📰 5. AI Security Risks Have Created a ‘Closing Window of Peril’
+### 📰 5. Exposed servers reveal how AI agents are going after the US government
 
-Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.
+Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers. The post Exposed servers reveal how AI agents are going after the US government appea
 
-> **来源**: [AI Security Risks Have Created a ‘Closing Window of Peril’](https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/)  #Wired Security
+> **来源**: [Exposed servers reveal how AI agents are going after the US government](https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/)  #CyberScoop
 
-### 📰 6. Malicious GitHub pull requests expose secrets without a single code merge
+### 📰 6. Trump’s AI task force tells agencies to address risks with existing laws
 
-Opening a pull request is a necessary first step towards contributing code to an open-source project. But security researchers are warning of an attack that abuses this process to run malicious code inside a project’s automated build environment, potentially exposing credentials and other sensitive 
+The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government. The post Trump’s AI task force tells agencies to address risks with existing laws appeared first on CyberScoop.
 
-> **来源**: [Malicious GitHub pull requests expose secrets without a single code merge](https://www.csoonline.com/article/4264380/malicious-github-pull-requests-expose-secrets-without-a-single-code-merge.html)  #CSO Online
+> **来源**: [Trump’s AI task force tells agencies to address risks with existing laws](https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/)  #CyberScoop
 
-### 📰 7. Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed
+### 📰 7. Beijing is recruiting the engineers behind American AI
 
-Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.
+Sanctions against MiraclePlus reveal how Beijing operates a systemic talent-recruitment pipeline targeting American AI engineers, forcing U.S. companies to look beyond individual employees and scrutinize the backers behind them. The post Beijing is recruiting the engineers behind American AI appeare
 
-> **来源**: [Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed](https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/)  #Wired Security
+> **来源**: [Beijing is recruiting the engineers behind American AI](https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/)  #CyberScoop
 
-### 📰 8. Vagueposting Is Fueling AI-Related Encryption Panic
+### 📰 8. Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know
 
-Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).
+Samsung appears to be planning to give Galaxy phones a new wake word.
 
-> **来源**: [Vagueposting Is Fueling AI-Related Encryption Panic](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/)  #Wired Security
+> **来源**: [Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know](https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/)  #ZDNet Security
 
-### 📰 9. The Risk of Consumer-to-Corporate Re-Sent Emails
+### 📰 9. Boston Scientific Notifies Customers About Personal Data Breach
 
-Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways. The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42.
+Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack
 
-> **来源**: [The Risk of Consumer-to-Corporate Re-Sent Emails](https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/)  #Unit 42
+> **来源**: [Boston Scientific Notifies Customers About Personal Data Breach](https://www.infosecurity-magazine.com/news/boston-scientific-customers/)  #Infosecurity Magazine
 
-### 📰 10. UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms
+### 📰 10. ICO Warns of Record Year for Cyber-Related Data Breaches
 
-Public bodies and CNI face a ransom payment ban, while medium and large firms must report attacks
+UK’s data protection regulator the ICO records 3270 cyber incidents resulting in a personal data breaches
 
-> **来源**: [UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms](https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/)  #Infosecurity Magazine
+> **来源**: [ICO Warns of Record Year for Cyber-Related Data Breaches](https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/)  #Infosecurity Magazine
 
 ---
 
