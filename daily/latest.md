@@ -1,68 +1,68 @@
-# 🤖🔒 AI+安全日报 | 2026-12-28
+# 🤖🔒 AI+安全日报 | 2026-12-29
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### ⚠️ 1. CVE-2026-159283 [HIGH 7.3]
+### 📰 1. 12 times attackers exploited critical AI-discovered bugs in 2026
 
-A vulnerability was identified in Canner WrenAI GenBI Classic up to 0.29.2. Affected by this vulnerability is the function saveDataSource of the file wren-ui/src/apollo/server/resolvers/projectResolver.ts of the component wren-ui. The manipulation leads to missing authentication. Remote exploitation
+AI is helping security researchers uncover vulnerabilities that might otherwise have remained hidden for years. But finding flaws faster doesn’t necessarily mean fixing them before attackers strike. In 2026, several AI-assisted discoveries were followed by real-world exploitation, sometimes within d
 
-> **来源**: [CVE-2026-159283 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-159283)  CVSS 7.3 HIGH · #NVD · #漏洞
+> **来源**: [12 times attackers exploited critical AI-discovered bugs in 2026](https://www.csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html)  #CSO Online
 
-### ⚠️ 2. CVE-2026-124757 [HIGH 7.8]
+### 📰 2. Security teams need AI tools — but don’t trust them yet
 
-A flaw was found in needrestart. An unprivileged local attacker can exploit this vulnerability to achieve privilege escalation and execute arbitrary commands with root privileges. The issue stems from unanchored control group (cgroup) path matching, which allows a local user to spoof process ownersh
+Agentic AI is making it easier for attackers to search for security holes, attack at pace, and build exploits for new vulnerabilities. Human defenders can’t keep up — but AI agents can. At least, that’s the vendor storyline. It’s true that security teams are looking to enhance their capabilities wit
 
-> **来源**: [CVE-2026-124757 [HIGH 7.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-124757)  CVSS 7.8 HIGH · #NVD · #漏洞
+> **来源**: [Security teams need AI tools — but don’t trust them yet](https://www.csoonline.com/article/4262234/security-teams-need-ai-tools-but-dont-trust-them-yet.html)  #CSO Online
 
-### 📰 3. Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs
+### 📰 3. Abuse With RMMs: The Needle in a Haystack
 
-Oracle addresses 281 CVEs in its December 2026 Critical Security Patch Update with 305 patches, including 40 critical updates.Key TakeawaysThe December 2026 Critical Security Patch Update (CSPU) contains fixes for 281 unique CVEs in 305 security updates40 issues (13.1% of all patches) were assigned 
+Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42.
 
-> **来源**: [Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs](https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves)  #Tenable Blog
+> **来源**: [Abuse With RMMs: The Needle in a Haystack](https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/)  #Unit 42
 
-### 📰 4. Security testing tripped Azure during mid-December Microsoft outages
+### 📰 4. Google is putting crypto-cracking guardrails on Gemini
 
-One of Microsoft’s own security scanning activities triggered a latent defect in the Host Agent, a component responsible for managing the health of servers supporting Azure Storage. The resulting failures made some Azure Storage resources unavailable across multiple public cloud regions between 17:2
+Google is restricting how its newest Gemini models can be used against the cryptography that protects most of the internet. The post Google is putting crypto-cracking guardrails on Gemini appeared first on CyberScoop.
 
-> **来源**: [Security testing tripped Azure during mid-December Microsoft outages](https://www.csoonline.com/article/4263809/security-testing-tripped-azure-during-mid-december-microsoft-outages.html)  #CSO Online
+> **来源**: [Google is putting crypto-cracking guardrails on Gemini](https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/)  #CyberScoop
 
-### 📰 5. Exposed servers reveal how AI agents are going after the US government
+### 📰 5. Thousands of Fake AI Agent Skills Push Windows Infostealer
 
-Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers. The post Exposed servers reveal how AI agents are going after the US government appea
+Fake skills topped the skills.sh Hot list and told AI coding agents to install a Windows stealer
 
-> **来源**: [Exposed servers reveal how AI agents are going after the US government](https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/)  #CyberScoop
+> **来源**: [Thousands of Fake AI Agent Skills Push Windows Infostealer](https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/)  #Infosecurity Magazine
 
-### 📰 6. Trump’s AI task force tells agencies to address risks with existing laws
+### 📰 6. Microsoft Moves Post-Quantum Target to 2027, Citing AI Risks
 
-The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government. The post Trump’s AI task force tells agencies to address risks with existing laws appeared first on CyberScoop.
+Microsoft moved its quantum-safe target up two years, warning AI may expose cryptographic flaws
 
-> **来源**: [Trump’s AI task force tells agencies to address risks with existing laws](https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/)  #CyberScoop
+> **来源**: [Microsoft Moves Post-Quantum Target to 2027, Citing AI Risks](https://www.infosecurity-magazine.com/news/microsoft-post-quantum-target-2027/)  #Infosecurity Magazine
 
-### 📰 7. Beijing is recruiting the engineers behind American AI
+### 📰 7. DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes
 
-Sanctions against MiraclePlus reveal how Beijing operates a systemic talent-recruitment pipeline targeting American AI engineers, forcing U.S. companies to look beyond individual employees and scrutinize the backers behind them. The post Beijing is recruiting the engineers behind American AI appeare
+Captured code showed the kit pulling payment threads from hijacked mailboxes for an AI email writer
 
-> **来源**: [Beijing is recruiting the engineers behind American AI](https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/)  #CyberScoop
+> **来源**: [DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes](https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/)  #Infosecurity Magazine
 
-### 📰 8. Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know
+### 📰 8. MOTT Botnet Targets Exposed Android Devices in 83 Countries
 
-Samsung appears to be planning to give Galaxy phones a new wake word.
+An open attacker server revealed a botnet targeting Android phones and TV boxes left exposed
 
-> **来源**: [Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know](https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/)  #ZDNet Security
+> **来源**: [MOTT Botnet Targets Exposed Android Devices in 83 Countries](https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/)  #Infosecurity Magazine
 
-### 📰 9. Boston Scientific Notifies Customers About Personal Data Breach
+### 📰 9. Perspectives on the Cryptographic Threat Horizon
 
-Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack
+Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential. The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42.
 
-> **来源**: [Boston Scientific Notifies Customers About Personal Data Breach](https://www.infosecurity-magazine.com/news/boston-scientific-customers/)  #Infosecurity Magazine
+> **来源**: [Perspectives on the Cryptographic Threat Horizon](https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/)  #Unit 42
 
-### 📰 10. ICO Warns of Record Year for Cyber-Related Data Breaches
+### 📰 10. House leaders press financial industry on quantum-era encryption
 
-UK’s data protection regulator the ICO records 3270 cyber incidents resulting in a personal data breaches
+Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a "cryptographic sprint" toward post-quantum encryption. The post House leaders press financial industry on quantum-era encryption appeared first o
 
-> **来源**: [ICO Warns of Record Year for Cyber-Related Data Breaches](https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/)  #Infosecurity Magazine
+> **来源**: [House leaders press financial industry on quantum-era encryption](https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/)  #CyberScoop
 
 ---
 
