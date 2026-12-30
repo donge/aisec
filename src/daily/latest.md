@@ -1,69 +1,69 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2026-12-30
+# 🤖🔒 AI+安全日报 | 2026-12-31
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### ⚠️ 1. CVE-2026-160397 [HIGH 7.5] 🔬
+### 📰 1. Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways
 
-Expr before 1.18.2 contains an allocation of resources without limits vulnerability in the toJSON, string and flatten builtins that allows attackers to bypass the VM memory budget. Attackers can submit sub-kilobyte expressions that repeatedly nest the same array, forcing exponentially large serializ
+Wireless networking vendor Ubiquiti is celebrating the end of the year by releasing patches for ten bugs in its UniFi OS, ranging in severity from 5.4 (Medium) to 9.6 (Critical). The company said in its advisory that the only fix for any of the flaws is an update to a patched version; it did not off
 
-> **来源**: [CVE-2026-160397 [HIGH 7.5] 🔬](https://nvd.nist.gov/vuln/detail/CVE-2026-160397)  CVSS 7.5 HIGH · #NVD · #漏洞
+> **来源**: [Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways](https://www.csoonline.com/article/4265761/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways.html)  #CSO Online
 
-### ⚠️ 2. CVE-2026-160396 [HIGH 7] 🔬
+### 📰 2. 2026: The year AI stacked the deck against cyber defenders
 
-Charmbracelet Crush before 1.2.0 contains an argument injection vulnerability in the bash tool auto-approval logic in internal/agent/tools/safe.go that checks git grep flags before shell glob expansion. Attackers controlling a repository can commit a file whose name expands to a -O<command> option, 
+“Defenders must be right every time, but attackers need only be right once.” This old cybersecurity saying captures why defending complex systems is much harder than breaching them: All it often takes is one unpatched security bug, one missed misconfiguration, or a single weak password. This year, w
 
-> **来源**: [CVE-2026-160396 [HIGH 7] 🔬](https://nvd.nist.gov/vuln/detail/CVE-2026-160396)  CVSS 7 HIGH · #NVD · #漏洞
+> **来源**: [2026: The year AI stacked the deck against cyber defenders](https://www.csoonline.com/article/4264208/2026-the-year-ai-stacked-the-deck-against-cyber-defenders.html)  #CSO Online
 
-### 📰 3. Citrix cloud breach exposes customer data, triggers widespread credential reset warning
+### ⚠️ 3. CVE-2026-160635 [HIGH 8.8]
 
-Attackers have breached production environment of Citrix Endpoint Management cloud service and stolen customer data, including potentially sensitive authentication information. Citrix is now urging customers to rotate credentials to mitigate risks. The intrusion occurred on December 24 and exploited
+facileManager before 6.0.11 contains an incorrect authorization vulnerability in fm_users::editUser() that allows authenticated non-admin users to modify authorization columns like user_group and account_id on their own account. Attackers can add a privileged group id as user_group in a type=users&a
 
-> **来源**: [Citrix cloud breach exposes customer data, triggers widespread credential reset warning](https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html)  #CSO Online
+> **来源**: [CVE-2026-160635 [HIGH 8.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-160635)  CVSS 8.8 HIGH · #NVD · #漏洞
 
-### 📰 4. The Worst Hacks of 2026
+### ⚠️ 4. CVE-2026-160630 [HIGH 7.1]
 
-Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.
+pH7Builder 14.3.6 before 18.6.0 contains a web cache poisoning vulnerability that allows unauthenticated attackers to store attacker-controlled URLs by forging the HTTP Host header. Attackers can send one request to pages such as /forgot/user, poisoning Uri::get() cached URLs so later visitors' logi
 
-> **来源**: [The Worst Hacks of 2026](https://www.wired.com/story/the-worst-hacks-of-2026/)  #Wired Security
+> **来源**: [CVE-2026-160630 [HIGH 7.1]](https://nvd.nist.gov/vuln/detail/CVE-2026-160630)  CVSS 7.1 HIGH · #NVD · #漏洞
 
-### ⚠️ 5. CVE-2026-160395 [HIGH 7.2]
+### ⚠️ 5. CVE-2026-160625 [HIGH 8.3]
 
-Cronicle through 0.9.150 contains an improper link resolution vulnerability in job log handling in lib/engine.js and lib/job.js that allows users running Run as User plugins to escalate privileges via symlinks. Attackers can replace the world-writable JOB_LOG file with a symlink so the root daemon c
+Aegra-cli before 0.14.1 contains an insecure default configuration vulnerability in the aegra dev command that binds to 0.0.0.0 with AUTH_TYPE=noop by copying .env.example. Attackers on the same network can access the unauthenticated API, /docs, /openapi.json and /mcp to read and modify assistants, 
 
-> **来源**: [CVE-2026-160395 [HIGH 7.2]](https://nvd.nist.gov/vuln/detail/CVE-2026-160395)  CVSS 7.2 HIGH · #NVD · #漏洞
+> **来源**: [CVE-2026-160625 [HIGH 8.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-160625)  CVSS 8.3 HIGH · #NVD · #漏洞
 
-### ⚠️ 6. CVE-2026-160393 [HIGH 7.3]
+### ⚠️ 6. CVE-2026-160465 [CRITICAL 9.1]
 
-Sdcb Chats before 1.17.1.811 contains a stored cross-site scripting vulnerability in FileController.cs that allows authenticated basic-role users to serve malicious HTML via client-supplied Content-Type. Attackers can upload an HTML file served inline without nosniff or CSP, stealing localStorage se
+A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an unknown function of the file /www/api of the component DNS Set Handler. Executing a manipulation of the argument nextdns_id can lead to os command injection. It is possible t
 
-> **来源**: [CVE-2026-160393 [HIGH 7.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-160393)  CVSS 7.3 HIGH · #NVD · #漏洞
+> **来源**: [CVE-2026-160465 [CRITICAL 9.1]](https://nvd.nist.gov/vuln/detail/CVE-2026-160465)  CVSS 9.1 CRITICAL · #NVD · #漏洞
 
-### 📰 7. Hackers made off with Google’s AI code, company says in SEC disclosure
+### 📰 7. How AI can help federal cyber defenders outpace adversaries
 
-Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said. The post Hackers made off with Google’s AI code, company says in SEC disclosure appeared first on CyberScoop.
+Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without unnecessarily shutting down critical government services. The post How AI can help federal cyber defenders outpace adversaries appeared first on Cybe
 
-> **来源**: [Hackers made off with Google’s AI code, company says in SEC disclosure](https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/)  #CyberScoop
+> **来源**: [How AI can help federal cyber defenders outpace adversaries](https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/)  #CyberScoop
 
-### 📰 8. In 2027, the hardest part of remediation will be the fix itself
+### 📰 8. AI Agents Are Destroying Online Privacy in Entirely New Ways
 
-AI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI model supply chains will pose the real challenge for security teams in 2027. The post In 2027, the hardest part of remediation will be the fix itself appeared first on CyberS
+If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.
 
-> **来源**: [In 2027, the hardest part of remediation will be the fix itself](https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/)  #CyberScoop
+> **来源**: [AI Agents Are Destroying Online Privacy in Entirely New Ways](https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/)  #Wired Security
 
-### 📰 9. Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices
+### 📰 9. Happy 17th Birthday to KrebsOnSecurity.com
 
-As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data. The post Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices appeared first on CyberScoop.
+KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeb
 
-> **来源**: [Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices](https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/)  #CyberScoop
+> **来源**: [Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)  #Krebs on Security
 
-### 📰 10. Hackers breached Citrix’s cloud service for managing work devices
+### 📰 10. EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe
 
-The company says customers should assume their stored credentials, keys, and certificates are compromised, and replace them. The post Hackers breached Citrix’s cloud service for managing work devices appeared first on CyberScoop.
+Elite hacking group Shahid Kaveh and three of its key operators have been sanctioned by the EU over the sabotage attacks on supermarket refrigeration systems
 
-> **来源**: [Hackers breached Citrix’s cloud service for managing work devices](https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/)  #CyberScoop
+> **来源**: [EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe](https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/)  #Infosecurity Magazine
 
 ---
 
