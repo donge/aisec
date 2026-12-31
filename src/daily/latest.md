@@ -1,69 +1,69 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2026-12-31
+# 🤖🔒 AI+安全日报 | 2027-01-01
 
 > 今日共收录 **10** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways
+### 📰 1. Apache Software Foundation data breach exposed backups and credentials
 
-Wireless networking vendor Ubiquiti is celebrating the end of the year by releasing patches for ten bugs in its UniFi OS, ranging in severity from 5.4 (Medium) to 9.6 (Critical). The company said in its advisory that the only fix for any of the flaws is an update to a patched version; it did not off
+The Apache Software Foundation (ASF) revealed last week that a connector included in its enterprise identity management project, Syncope, allowed an attacker to access its internal systems, backups, and credentials. The security notification explained that the breach was made possible because a comp
 
-> **来源**: [Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways](https://www.csoonline.com/article/4265761/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways.html)  #CSO Online
+> **来源**: [Apache Software Foundation data breach exposed backups and credentials](https://www.csoonline.com/article/4265857/apache-software-foundation-data-breach-exposed-backups-and-credentials.html)  #CSO Online
 
-### 📰 2. 2026: The year AI stacked the deck against cyber defenders
+### 📰 2. The velocity gap: AI’s cybersecurity risk is hiding in plain sight
 
-“Defenders must be right every time, but attackers need only be right once.” This old cybersecurity saying captures why defending complex systems is much harder than breaching them: All it often takes is one unpatched security bug, one missed misconfiguration, or a single weak password. This year, w
+AI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the delayed shift to post-quantum encryption—into the defining cyber risk of the era The post The velocity gap: AI’s cybersecurity risk is hiding in plain sight appeared first 
 
-> **来源**: [2026: The year AI stacked the deck against cyber defenders](https://www.csoonline.com/article/4264208/2026-the-year-ai-stacked-the-deck-against-cyber-defenders.html)  #CSO Online
+> **来源**: [The velocity gap: AI’s cybersecurity risk is hiding in plain sight](https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/)  #CyberScoop
 
-### ⚠️ 3. CVE-2026-160635 [HIGH 8.8]
+### 📰 3. First-known exploit chain against Apple’s iOS 27 has some unusual features
 
-facileManager before 6.0.11 contains an incorrect authorization vulnerability in fm_users::editUser() that allows authenticated non-admin users to modify authorization columns like user_group and account_id on their own account. Attackers can add a privileged group id as user_group in a type=users&a
+The hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known exploit chain against Apple’s iOS 27 has some unusual features appeared first on CyberScoop.
 
-> **来源**: [CVE-2026-160635 [HIGH 8.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-160635)  CVSS 8.8 HIGH · #NVD · #漏洞
+> **来源**: [First-known exploit chain against Apple’s iOS 27 has some unusual features](https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/)  #CyberScoop
 
-### ⚠️ 4. CVE-2026-160630 [HIGH 7.1]
+### 📰 4. Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns
 
-pH7Builder 14.3.6 before 18.6.0 contains a web cache poisoning vulnerability that allows unauthenticated attackers to store attacker-controlled URLs by forging the HTTP Host header. Attackers can send one request to pages such as /forgot/user, poisoning Uri::get() cached URLs so later visitors' logi
+Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42.
 
-> **来源**: [CVE-2026-160630 [HIGH 7.1]](https://nvd.nist.gov/vuln/detail/CVE-2026-160630)  CVSS 7.1 HIGH · #NVD · #漏洞
+> **来源**: [Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns](https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/)  #Unit 42
 
-### ⚠️ 5. CVE-2026-160625 [HIGH 8.3]
+### 📰 5. glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities
 
-Aegra-cli before 0.14.1 contains an insecure default configuration vulnerability in the aegra dev command that binds to 0.0.0.0 with AUTH_TYPE=noop by copying .env.example. Attackers on the same network can access the unauthenticated API, /docs, /openapi.json and /mcp to read and modify assistants, 
+Four separate Linux flaws were disclosed in December 2026, and two can be reached over the network. Exploit code is public for glib*hit, which can let a local user gain root. A public repository claims to trigger ConfusedTCP, but we have not verified it. We were not aware of any of the four being ex
 
-> **来源**: [CVE-2026-160625 [HIGH 8.3]](https://nvd.nist.gov/vuln/detail/CVE-2026-160625)  CVSS 8.3 HIGH · #NVD · #漏洞
+> **来源**: [glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities](https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux)  #Tenable Blog
 
-### ⚠️ 6. CVE-2026-160465 [CRITICAL 9.1]
+### ⚠️ 6. CVE-2026-161203 [HIGH 7.5]
 
-A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an unknown function of the file /www/api of the component DNS Set Handler. Executing a manipulation of the argument nextdns_id can lead to os command injection. It is possible t
+ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, the HTTP/2 request path buffers DATA frames without enforcing the per-request body-size limit used by HTTP/1.1, and authentication is deferred until the stream ends. An unauthenticated remote client ca
 
-> **来源**: [CVE-2026-160465 [CRITICAL 9.1]](https://nvd.nist.gov/vuln/detail/CVE-2026-160465)  CVSS 9.1 CRITICAL · #NVD · #漏洞
+> **来源**: [CVE-2026-161203 [HIGH 7.5]](https://nvd.nist.gov/vuln/detail/CVE-2026-161203)  CVSS 7.5 HIGH · #NVD · #漏洞
 
-### 📰 7. How AI can help federal cyber defenders outpace adversaries
+### 📰 7. How to decide what to patch in a same-day exploitation era
 
-Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without unnecessarily shutting down critical government services. The post How AI can help federal cyber defenders outpace adversaries appeared first on Cybe
+Attackers weaponized new flaws within hours this year, and only a few hundred of the record disclosures were documented in attacks. Finding the next one starts with knowing what an attacker could reach. The post How to decide what to patch in a same-day exploitation era appeared first on CyberScoop.
 
-> **来源**: [How AI can help federal cyber defenders outpace adversaries](https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/)  #CyberScoop
+> **来源**: [How to decide what to patch in a same-day exploitation era](https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/)  #CyberScoop
 
-### 📰 8. AI Agents Are Destroying Online Privacy in Entirely New Ways
+### 📰 8. The QR Code Backlash Is Back
 
-If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.
+Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.
 
-> **来源**: [AI Agents Are Destroying Online Privacy in Entirely New Ways](https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/)  #Wired Security
+> **来源**: [The QR Code Backlash Is Back](https://www.wired.com/story/the-qr-code-backlash-is-back/)  #Wired Security
 
-### 📰 9. Happy 17th Birthday to KrebsOnSecurity.com
+### 📰 9. ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw
 
-KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeb
+The UK’s data protection regulator has chosen not to fine HMRC for a breach impacting 8.5 million taxpayers
 
-> **来源**: [Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)  #Krebs on Security
+> **来源**: [ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw](https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/)  #Infosecurity Magazine
 
-### 📰 10. EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe
+### 📰 10. PHP Releases Patches Fixing New Series of Critical Vulnerabilities
 
-Elite hacking group Shahid Kaveh and three of its key operators have been sanctioned by the EU over the sabotage attacks on supermarket refrigeration systems
+A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language
 
-> **来源**: [EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe](https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/)  #Infosecurity Magazine
+> **来源**: [PHP Releases Patches Fixing New Series of Critical Vulnerabilities](https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/)  #Infosecurity Magazine
 
 ---
 
