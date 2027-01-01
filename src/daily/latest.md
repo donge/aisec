@@ -1,69 +1,63 @@
 # 今日日报
-# 🤖🔒 AI+安全日报 | 2027-01-01
+# 🤖🔒 AI+安全日报 | 2027-01-02
 
-> 今日共收录 **10** 条，AI+安全领域重要动态速览
+> 今日共收录 **9** 条，AI+安全领域重要动态速览
 
 ---
 
-### 📰 1. Apache Software Foundation data breach exposed backups and credentials
+### ⚠️ 1. CVE-2026-162151 [HIGH 7.1]
 
-The Apache Software Foundation (ASF) revealed last week that a connector included in its enterprise identity management project, Syncope, allowed an attacker to access its internal systems, backups, and credentials. The security notification explained that the breach was made possible because a comp
+Streamystats 2.0.0 before 2.23.2 contains a missing authorization vulnerability that allows authenticated non-admin users to invoke server actions in lib/db/locations.ts without identity or role checks. Attackers can call functions like getUserLocationHistory() or resolveAnomaly() with another user'
 
-> **来源**: [Apache Software Foundation data breach exposed backups and credentials](https://www.csoonline.com/article/4265857/apache-software-foundation-data-breach-exposed-backups-and-credentials.html)  #CSO Online
+> **来源**: [CVE-2026-162151 [HIGH 7.1]](https://nvd.nist.gov/vuln/detail/CVE-2026-162151)  CVSS 7.1 HIGH · #NVD · #漏洞
 
-### 📰 2. The velocity gap: AI’s cybersecurity risk is hiding in plain sight
+### ⚠️ 2. CVE-2026-162157 [HIGH 7.8]
 
-AI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the delayed shift to post-quantum encryption—into the defining cyber risk of the era The post The velocity gap: AI’s cybersecurity risk is hiding in plain sight appeared first 
+BentoML 1.4.31 through 1.4.40 contains a Dockerfile instruction injection vulnerability in the base_v2.j2 template that renders build-stage env names without newline normalization. Attackers can distribute a crafted Bento archive whose env name embeds a newline and RUN instruction, executing command
 
-> **来源**: [The velocity gap: AI’s cybersecurity risk is hiding in plain sight](https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/)  #CyberScoop
+> **来源**: [CVE-2026-162157 [HIGH 7.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-162157)  CVSS 7.8 HIGH · #NVD · #漏洞
 
-### 📰 3. First-known exploit chain against Apple’s iOS 27 has some unusual features
+### ⚠️ 3. CVE-2026-162155 [HIGH 7.8]
 
-The hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known exploit chain against Apple’s iOS 27 has some unusual features appeared first on CyberScoop.
+BentoML 1.4.31 and 1.4.36 through 1.4.40 contains a Dockerfile instruction injection vulnerability in the base_v2.j2 template, which renders image.build_include entries without newline filtering. Attackers can distribute crafted Bento archives with newline-injected RUN instructions that execute duri
 
-> **来源**: [First-known exploit chain against Apple’s iOS 27 has some unusual features](https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/)  #CyberScoop
+> **来源**: [CVE-2026-162155 [HIGH 7.8]](https://nvd.nist.gov/vuln/detail/CVE-2026-162155)  CVSS 7.8 HIGH · #NVD · #漏洞
 
-### 📰 4. Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns
+### ⚠️ 4. CVE-2026-162152 [HIGH 7.4]
 
-Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42.
+HasteHealth before 0.135.1 contains an improper restriction of excessive authentication attempts vulnerability in totp_verification_post() that lets attackers brute-force TOTP codes. Attackers who know a user's password can repeatedly submit six-digit codes in the same pending session to bypass two-
 
-> **来源**: [Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns](https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/)  #Unit 42
+> **来源**: [CVE-2026-162152 [HIGH 7.4]](https://nvd.nist.gov/vuln/detail/CVE-2026-162152)  CVSS 7.4 HIGH · #NVD · #漏洞
 
-### 📰 5. glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities
+### 📰 5. Redis Swaps Signing Key After Attack on Its Build Systems
 
-Four separate Linux flaws were disclosed in December 2026, and two can be reached over the network. Exploit code is public for glib*hit, which can let a local user gain root. A public repository claims to trigger ConfusedTCP, but we have not verified it. We were not aware of any of the four being ex
+Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups
 
-> **来源**: [glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities](https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux)  #Tenable Blog
+> **来源**: [Redis Swaps Signing Key After Attack on Its Build Systems](https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/)  #Infosecurity Magazine
 
-### ⚠️ 6. CVE-2026-161203 [HIGH 7.5]
+### 📰 6. Oracle Patches Database Bug That Went Unnoticed Since 2002
 
-ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, the HTTP/2 request path buffers DATA frames without enforcing the per-request body-size limit used by HTTP/1.1, and authentication is deferred until the stream ends. An unauthenticated remote client ca
+An attacker with no database account could run commands on unpatched servers, Xint showed
 
-> **来源**: [CVE-2026-161203 [HIGH 7.5]](https://nvd.nist.gov/vuln/detail/CVE-2026-161203)  CVSS 7.5 HIGH · #NVD · #漏洞
+> **来源**: [Oracle Patches Database Bug That Went Unnoticed Since 2002](https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/)  #Infosecurity Magazine
 
-### 📰 7. How to decide what to patch in a same-day exploitation era
+### 📰 7. Attacker Rigged Bex Log Redactor to Leak Cloud Secrets
 
-Attackers weaponized new flaws within hours this year, and only a few hundred of the record disclosures were documented in attacks. Finding the next one starts with knowing what an attacker could reach. The post How to decide what to patch in a same-day exploitation era appeared first on CyberScoop.
+A likely hijacked account let an attacker print a deployment platform's secrets into public logs
 
-> **来源**: [How to decide what to patch in a same-day exploitation era](https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/)  #CyberScoop
+> **来源**: [Attacker Rigged Bex Log Redactor to Leak Cloud Secrets](https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/)  #Infosecurity Magazine
 
-### 📰 8. The QR Code Backlash Is Back
+### 📰 8. Crypto Attacks Triple to Hit $9bn in Losses
 
-Since the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for diners.
+TRM Labs says hackers stole a record $9bn in cryptocurrency in 2026
 
-> **来源**: [The QR Code Backlash Is Back](https://www.wired.com/story/the-qr-code-backlash-is-back/)  #Wired Security
+> **来源**: [Crypto Attacks Triple to Hit $9bn in Losses](https://www.infosecurity-magazine.com/news/crypto-attacks-triple-to-hit-9bn/)  #Infosecurity Magazine
 
-### 📰 9. ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw
+### 📰 9. Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn
 
-The UK’s data protection regulator has chosen not to fine HMRC for a breach impacting 8.5 million taxpayers
+The call for action comes weeks after an earlier warning, with agencies this time listing specific algorithms that need faster migration. The post Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn appeared first on CyberScoop.
 
-> **来源**: [ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw](https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/)  #Infosecurity Magazine
-
-### 📰 10. PHP Releases Patches Fixing New Series of Critical Vulnerabilities
-
-A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language
-
-> **来源**: [PHP Releases Patches Fixing New Series of Critical Vulnerabilities](https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/)  #Infosecurity Magazine
+> **来源**: [Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn](https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/)  #CyberScoop
 
 ---
 
